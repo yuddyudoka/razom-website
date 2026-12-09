@@ -1,0 +1,6 @@
+/.hosting/
+/.firebase/
+/firebase-debug.log*
+/node_modules/
+/.env*
+/gha-creds-*.json
