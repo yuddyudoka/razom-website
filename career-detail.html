@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Job Details | Razom Healthcare</title>
+  <meta name="description" content="Explore caregiving opportunities with Razom Healthcare.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="home-sections.css">
+  <link rel="stylesheet" href="form-pickers.css">
+  <link rel="stylesheet" href="careers.css">
+  <script src="content/cms-data.js" defer></script>
+  <script src="content/home-services.js" defer></script>
+  <script src="site-shell.js" defer></script>
+  <script src="cms-public.js" defer></script>
+  <script src="navigation.js" defer></script>
+  <script src="site-interactions.js" defer></script>
+  <script src="content/careers.js" defer></script>
+  <script src="career-application-selects.js" defer></script>
+  <script src="career-detail.js" defer></script>
+</head>
+<body data-page="career-detail">
+  <div data-site-part="header"></div>
+  <main>
+    <div class="page-banner careers-banner">
+      <img src="assets/careers-banner.png" alt="Three caregivers talking in a sunlit living room" width="1774" height="887" fetchpriority="high">
+    </div>
+    <div class="career-detail page-width" data-career-detail hidden>
+      <aside class="career-detail-summary" aria-labelledby="job-title">
+        <h1 id="job-title"></h1>
+        <p data-job-summary></p>
+        <ul class="career-meta career-detail-meta" role="list">
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <span data-job-workplace></span>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <span data-job-employment></span>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M7 12h.01M17 12h.01"/></svg>
+            <span data-job-pay></span>
+          </li>
+        </ul>
+        <button class="button" type="button" data-apply>Apply for this role</button>
+      </aside>
+      <article class="career-detail-copy" aria-label="Job description">
+        <section aria-labelledby="job-overview">
+          <h2 id="job-overview">Job Overview</h2>
+          <p data-job-overview></p>
+        </section>
+        <section aria-labelledby="job-qualifications">
+          <h2 id="job-qualifications">What We’re Seeking</h2>
+          <ul data-job-qualifications></ul>
+        </section>
+        <section aria-labelledby="job-duties">
+          <h2 id="job-duties">What You’ll Do</h2>
+          <ul data-job-duties></ul>
+        </section>
+        <section id="how-to-apply" aria-labelledby="apply-title">
+          <h2 id="apply-title">How to Apply</h2>
+          <p>Select <strong>Apply for this role</strong> to open the application.</p>
+          <p>For questions or concerns, email <a data-job-email href="mailto:info@razomhealthcare.com">info@razomhealthcare.com</a> or call <a href="tel:+17703294102">+1 (770) 329-4102</a>.</p>
+        </section>
+      </article>
+    </div>
+    <section class="career-unavailable page-width" data-career-unavailable hidden>
+      <h1>This position is unavailable</h1>
+      <p><a href="careers.html">View open positions</a></p>
+    </section>
+    <div class="career-sticky-apply" hidden>
+      <button class="button" type="button" data-apply>Apply for this role</button>
+    </div>
+    <div data-site-part="finalCare"></div>
+  </main>
+  <div data-site-part="footer"></div>
+  <dialog class="career-application" aria-labelledby="application-title">
+    <header class="career-application-heading">
+      <h2 id="application-title">Join Our Care Team</h2>
+      <button type="button" class="career-application-close" aria-label="Close application" autofocus>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </header>
+    <div class="career-application-scroll">
+      <p>Complete the form below to express your interest in working with Razom Healthcare.</p>
+      <p class="career-application-note" id="application-note">Application preview. Online submissions are currently unavailable.</p>
+      <form class="career-application-form" aria-describedby="application-note">
+        <div class="career-application-fields">
+          <label>First Name <input name="firstName" autocomplete="given-name" required></label>
+          <label>Last Name <input name="lastName" autocomplete="family-name" required></label>
+          <label>Phone Number <input name="phone" type="tel" autocomplete="tel" required></label>
+          <label>Email Address <input name="email" type="email" autocomplete="email" required></label>
+          <label>Position Applying For <select name="role" required></select></label>
+          <label>City/County <input name="location" autocomplete="address-level2" placeholder="e.g. Clayton County" required></label>
+          <label>Caregiving Experience
+            <select name="experience" required>
+              <option value="" disabled selected>Select one…</option>
+              <option>No prior experience</option><option>Less than one year</option>
+              <option>One to three years</option><option>More than three years</option>
+            </select>
+          </label>
+          <label>Certification
+            <select name="certification" required>
+              <option value="" disabled selected>Select one…</option>
+              <option>CNA</option><option>PCA</option><option>Other</option><option>None</option>
+            </select>
+          </label>
+          <label class="career-application-wide">Upload CV/Résumé
+            <span class="career-application-upload">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18H6a4 4 0 1 1 .8-7.9 5.3 5.3 0 0 1 10.3-.8 4.4 4.4 0 0 1 .9 8.7h-1M12 21V12m-3 3 3-3 3 3"/></svg>
+              <input name="resume" type="file" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png" aria-describedby="resume-types">
+              <small id="resume-types">PDF, Word, JPG or PNG</small>
+            </span>
+          </label>
+          <label class="career-application-wide">Additional Information <textarea name="notes" rows="4" placeholder="Briefly describe relevant experience"></textarea></label>
+          <label class="career-application-wide career-application-check"><input name="workAuthorization" type="checkbox" required> <span>I am legally authorized to work in the United States.</span></label>
+          <label class="career-application-wide career-application-check"><input name="consent" type="checkbox" required> <span>I agree that Razom Healthcare may contact me regarding my application.</span></label>
+        </div>
+        <button type="submit" class="button career-application-submit" disabled>Apply for this role</button>
+      </form>
+    </div>
+  </dialog>
+</body>
+</html>

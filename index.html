@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Razom Healthcare</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="content/cms-data.js" defer></script>
+  <script src="content/home-services.js" defer></script>
+  <script src="site-shell.js" defer></script>
+  <script src="cms-public.js" defer></script>
+  <script src="navigation.js" defer></script>
+  <script src="site-interactions.js" defer></script>
+  <link rel="stylesheet" href="home-sections.css">
+  <script src="service-cards.js" defer></script>
+  <script src="home-sections.js" defer></script>
+</head>
+<body data-page="home">
+  <div data-site-part="header"></div>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <video class="hero-photo" data-background-video="assets/home-hero-motion.mp4" data-mobile-video="assets/home-hero-motion-mobile.mp4" poster="assets/home-care.png" muted playsinline loop preload="none" aria-hidden="true"></video>
+      <div class="page-width">
+        <div class="hero-content">
+          <h1 id="hero-title">Helping Your Loved Ones Live Better</h1>
+          <p>At Razom Healthcare, we provide compassionate, personalized home care services that help seniors and individuals who need additional support live safely, comfortably,</p>
+          <div class="hero-actions">
+            <a class="button" href="tel:+17703294102">Call Us Now – +1 (770) 329-4102</a>
+            <button class="button button-outline" type="button" data-callback>Request a Callback</button>
+          </div>
+          <p class="hero-after-hours">After hours – <a href="tel:+14706516669">+1 (470) 651-6669</a></p>
+        </div>
+      </div>
+    </section>
+    <div data-site-part="metrics"></div>
+    <div class="google-review-badge page-width">
+      <a href="https://www.google.com/search?q=razom+healthcare+llc%2C+bar+harbor+drive%2C+riverdale%2C+ga#lrd=0x88f4fbe492fe9ae7:0x1ea8078a5fc58028,3,,," target="_blank" rel="noopener">
+        <img src="assets/google-review-badge.png" width="360" height="210" alt="Read Razom Healthcare reviews on Google">
+      </a>
+    </div>
+    <section class="services page-width" id="services" aria-labelledby="services-title" data-service-view="home" hidden>
+      <div class="services-heading">
+        <div>
+          <p class="services-label"></p>
+          <h2 id="services-title"></h2>
+        </div>
+      </div>
+      <div class="services-grid" id="service-cards"></div>
+      <a class="button services-cta"></a>
+    </section>
+    <section class="care-approach" id="about" aria-label="Our approach to home care">
+      <div class="care-approach-stage">
+        <img class="care-approach-photo" src="assets/care-support.png" width="1774" height="887" alt="" loading="lazy">
+        <div class="care-approach-content page-width">
+          <div class="care-approach-card">
+            <p>At Razom Healthcare, we believe quality care goes beyond everyday assistance. Our compassionate caregivers provide personalized support that helps seniors feel safe, valued, and comfortable while maintaining their independence and dignity at home.</p>
+            <ul class="care-trust-points">
+              <li><svg class="care-trust-icon" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-3.5 7-10V6l-7-3-7 3v6c0 6.5 7 10 7 10Z"/><path d="m9 12 2 2 4-4"/></svg><div><strong>Georgia-Licensed Agency</strong><span>Verified, licensed &amp; fully insured</span></div></li>
+              <li><svg class="care-trust-icon" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3.5"/><path d="M2 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 3.7 1.6m.3 3.4 2 2 5-5"/></svg><div><strong>Background-Checked Caregivers</strong><span>Every caregiver vetted before placement</span></div></li>
+              <li><svg class="care-trust-icon" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M3 10h18m-14 5h3m3 0h2"/></svg><div><strong>Medicaid Waivers Accepted</strong><span>CCSP, SOURCE, ICWP, NOW, COMP, GAPP</span></div></li>
+              <li><svg class="care-trust-icon" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5H6a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="8" y="2" width="8" height="6" rx="2"/><path d="m8 14 2 2 5-5"/></svg><div><strong>Personalised Care Plans</strong><span>Designed around your loved one — not a template</span></div></li>
+            </ul>
+            <a class="button" href="about.html">Learn More About Razom</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div data-site-part="careProcess"></div>
+    <section class="care-benefits page-width" aria-labelledby="care-benefits-title">
+      <div class="care-benefits-heading">
+        <p>~Benefits</p>
+        <h2 id="care-benefits-title">Compassionate Care You Can Count On</h2>
+      </div>
+      <div class="care-benefits-grid">
+        <div class="benefit-column">
+          <article class="benefit-card">
+            <span class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 11s-3-1.8-3-4a2 2 0 0 1 3-1.7A2 2 0 0 1 15 7c0 2.2-3 4-3 4ZM3 17h4l3-3h4a1.5 1.5 0 0 1 0 3h-2m-9 3h10l7-4a1.5 1.5 0 0 0-1.5-2.6l-3 1.6"/></svg>
+            </span>
+            <div>
+              <h3>Personalized Care</h3>
+              <p>We tailor our care services to your loved one’s unique needs, preferences, and routines.</p>
+            </div>
+          </article>
+          <article class="benefit-card">
+            <span class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-3.5 7-10V6l-7-3-7 3v6c0 6.5 7 10 7 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <div>
+              <h3>Trusted Caregivers</h3>
+              <p>Our background-checked caregivers provide support, helping families feel reassured.</p>
+            </div>
+          </article>
+        </div>
+        <img class="care-benefits-photo" src="assets/care-benefits.png" alt="A caregiver and an older woman tending a potted plant together" width="800" height="966" loading="lazy">
+        <div class="benefit-column">
+          <article class="benefit-card">
+            <span class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-8 9 8v9H3Z"/><path d="M12 17s-4-2-4-4a2 2 0 0 1 4-1 2 2 0 0 1 4 1c0 2-4 4-4 4Z"/></svg>
+            </span>
+            <div>
+              <h3>Independent Living</h3>
+              <p>We help seniors maintain their independence and comfort in familiar home surroundings.</p>
+            </div>
+          </article>
+          <article class="benefit-card">
+            <span class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20v-2a6 6 0 0 1 12 0v2Zm12-6a4.5 4.5 0 0 1 6 4v2h-6"/></svg>
+            </span>
+            <div>
+              <h3>Family Reassurance</h3>
+              <p>Enjoy greater peace of mind knowing your loved ones receive everyday support.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="service-areas page-width" id="service-areas" aria-labelledby="service-areas-title">
+      <p class="home-section-label">~Service Areas</p>
+      <h2 id="service-areas-title">Our Compassionate Home Care Closer to You</h2>
+      <div class="coverage-map">
+        <img src="assets/revised-service-map.png" width="2880" height="1764" alt="" loading="lazy">
+        <ul class="coverage-counties" aria-label="Featured Georgia counties"></ul>
+      </div>
+      <a class="button" href="service-areas.html">View All Service Areas</a>
+    </section>
+
+    <div data-site-part="testimonials"></div>
+    <div data-site-part="finalCare"></div>
+    <div data-site-part="serviceCards"></div>
+  </main>
+  <div data-site-part="footer"></div>
+</body>
+</html>
+

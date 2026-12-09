@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services | Razom Healthcare</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="home-sections.css">
+  <script src="content/cms-data.js" defer></script>
+  <script src="content/home-services.js" defer></script>
+  <script src="site-shell.js" defer></script>
+  <script src="cms-public.js" defer></script>
+  <script src="navigation.js" defer></script>
+  <script src="site-interactions.js" defer></script>
+  <script src="service-cards.js" defer></script>
+</head>
+<body data-page="services">
+  <div data-site-part="header"></div>
+  <main>
+    <div class="page-banner services-banner">
+      <img src="assets/services-banner.png" alt="" fetchpriority="high">
+    </div>
+    <section class="services services-directory page-width" id="services" aria-labelledby="services-title" data-service-view="directory" hidden>
+      <div class="services-directory-heading">
+        <p class="services-label"></p>
+        <h1 id="services-title"></h1>
+      </div>
+      <div class="services-grid" id="service-cards"></div>
+    </section>
+    <div data-site-part="finalCare"></div>
+    <div data-site-part="serviceCards"></div>
+  </main>
+  <div data-site-part="footer"></div>
+</body>
+</html>

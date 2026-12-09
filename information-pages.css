@@ -1,0 +1,69 @@
+.service-areas-page-banner { --page-banner-position: center 12%; }
+.faq-page-banner { --page-banner-position: center 23%; }
+
+.information-heading { padding-block: 40px; text-align: center; }
+.information-heading .home-section-label { margin: 0 0 4px; }
+.information-heading h1 {
+  max-width: 806px;
+  margin-inline: auto;
+  font-size: 3.5rem;
+  font-weight: 500;
+  text-wrap: balance;
+}
+[data-page="service-areas-page"] .information-heading h1 { max-width: 620px; }
+
+.faq-directory {
+  display: grid;
+  gap: 32px;
+  max-width: 840px;
+  padding-block: 40px 80px;
+}
+.faq-topic h2 { margin: 0 0 12px; font-size: 1.5rem; font-weight: 500; }
+
+.county-directory {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 40px 21px;
+  margin-block: 0;
+  padding: 40px 0 80px;
+  list-style: none;
+}
+.county-card {
+  padding: 8px 8px 17px;
+  border-radius: 24px;
+  background: #f6f6f6;
+}
+.county-card-art {
+  position: relative;
+  aspect-ratio: 397 / 304;
+  overflow: hidden;
+  border-radius: 16px;
+  background: var(--surface);
+}
+.county-art-content { position: absolute; inset: 0; transition: transform 230ms ease; }
+.county-art-map { position: absolute; inset: -19% auto auto 0; width: 287%; height: 125%; }
+.county-art-marker { position: absolute; top: 37%; left: 50%; translate: -50% 0; }
+.county-card-copy { display: grid; justify-items: center; gap: 4px; padding: 14px 8px 0; text-align: center; }
+.county-card-copy h2 { margin: 0; font-size: 1.5rem; font-weight: 500; }
+.county-card-copy p { color: #666; }
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .county-card:hover .county-art-content { transform: scale(1.045); }
+}
+@media (max-width: 980px) {
+  .county-directory { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 767px) {
+  .information-heading { padding-block: 32px; }
+  .information-heading h1 { font-size: 2.5rem; }
+  .faq-heading-break { display: none; }
+  .faq-directory, .county-directory { padding-block: 8px 48px; }
+  .county-directory { gap: 16px; }
+}
+@media (max-width: 540px) {
+  .county-directory { grid-template-columns: minmax(0, 1fr); }
+}
+
+.county-card { scroll-margin-block-start: calc(var(--header-height, 86px) + 16px); }
+.county-load-more { display: flex; justify-content: center; margin-block: 0 48px; }
+.county-directory:has(+ .county-load-more:not([hidden])) { padding-bottom: 20px; }

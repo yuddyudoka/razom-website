@@ -1,0 +1,184 @@
+.about-intro {
+  padding-block: 40px;
+  color: #111;
+  text-align: center;
+}
+
+.about-intro p {
+  color: #666;
+  text-transform: uppercase;
+}
+
+.about-intro h1 {
+  max-width: 526px;
+  margin: 4px auto 0;
+  font-size: 3.5rem;
+  font-weight: 500;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.about-story {
+  display: grid;
+  grid-template-columns: minmax(0, 15fr) minmax(0, 16fr);
+  align-items: center;
+  gap: 40px;
+  padding-block: 40px 80px;
+}
+
+.about-story > img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 15 / 14;
+  max-height: 560px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.about-story-copy {
+  display: grid;
+  gap: 20px;
+}
+
+.about-story-copy h2 {
+  margin: 0;
+  color: #242026;
+  font-size: 3rem;
+  font-weight: 400;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.about-story-copy .home-section-label {
+  margin: 0;
+  font-size: .875rem;
+}
+
+.about-story-copy p,
+.about-purpose p {
+  color: #68636b;
+  font-size: 1.25rem;
+}
+
+.about-purpose {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 32px;
+  padding-block: 80px;
+}
+
+.about-purpose article {
+  padding: 24px;
+  border-radius: 24px;
+  background: #f5f3f6;
+}
+
+.about-purpose h2 {
+  margin: 0 0 16px;
+  color: #242026;
+  font-size: 1.875rem;
+  font-weight: 500;
+}
+
+.about-banner {
+  --page-banner-position: center 18%;
+}
+
+.about-feature {
+  --feature-height: calc(100svh - var(--header-height, 86px));
+  position: relative;
+  height: var(--feature-height);
+  clip-path: inset(0);
+  background: #e4d9cc;
+}
+
+.about-feature-layer {
+  position: fixed;
+  inset: var(--header-height, 86px) 0 auto;
+  width: 100%;
+  height: var(--feature-height);
+}
+
+.about-feature-media {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 47% center;
+}
+
+.about-gallery {
+  --gallery-gap: 20px;
+  --gallery-photo-width: clamp(230px, 29vw, 360px);
+  max-width: 1900px;
+  margin-inline: auto;
+  padding-block: 80px;
+  overflow: hidden;
+}
+
+.about-gallery-track {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--gallery-gap);
+  margin: 0;
+  padding: 0 var(--gutter);
+  list-style: none;
+}
+
+.about-gallery-track li {
+  width: min(var(--gallery-photo-width), 100%);
+  flex: none;
+}
+
+.about-gallery-track img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 62px;
+}
+
+.about-gallery-track [data-gallery-copy] { display: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .about-gallery.is-looping .about-gallery-track {
+    width: max-content;
+    flex-wrap: nowrap;
+    padding: 0 var(--gallery-gap) 0 0;
+    animation: about-gallery-loop 44s linear infinite paused;
+  }
+
+  .about-gallery.is-looping li { width: var(--gallery-photo-width); }
+  .about-gallery.is-looping [data-gallery-copy] { display: block; }
+  .about-gallery.is-looping.is-visible .about-gallery-track { animation-play-state: running; }
+}
+
+@keyframes about-gallery-loop {
+  to { transform: translateX(-50%); }
+}
+
+@media (max-width: 800px) {
+  .about-intro h1 { font-size: 2.5rem; }
+  .about-story, .about-purpose { grid-template-columns: minmax(0, 1fr); }
+  .about-story { gap: 24px; padding-block: 0 48px; }
+  .about-story > img { aspect-ratio: 5 / 4; max-height: 460px; }
+  .about-story-copy { gap: 14px; }
+  .about-story-copy h2 { font-size: 2rem; text-wrap: initial; }
+  .about-story-copy p, .about-purpose p { font-size: 1rem; }
+  .about-purpose { gap: 16px; }
+  .about-purpose, .about-gallery { padding-block: 48px; }
+  .about-purpose article { padding: 20px; }
+  .about-purpose h2 { margin-bottom: 10px; font-size: 1.5rem; }
+  .about-gallery { --gallery-gap: 12px; --gallery-photo-width: clamp(220px, 74vw, 320px); }
+  .about-gallery-track img { border-radius: 32px; }
+}
+
+@media (max-width: 600px) {
+  .about-feature-media { object-position: 44% center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-feature-layer { position: absolute; inset: 0; height: 100%; }
+}

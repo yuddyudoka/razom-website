@@ -1,0 +1,2 @@
+const servicesPageContent = {label: razomContent.services.label, heading: razomContent.services.heading, services: razomContent.services.items.filter(item => item.listed)};
+const homeServicesContent = {label: razomContent.services.homeLabel, heading: razomContent.services.homeHeading, explore: {label: razomContent.services.buttonLabel, href: "services.html"}, services: servicesPageContent.services.filter(item => item.featured)};

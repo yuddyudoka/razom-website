@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Content Studio | Razom Healthcare</title>
+  <link rel="stylesheet" href="/admin.css">
+  <script src="/schema.js" defer></script>
+  <script src="/admin.js" defer></script>
+</head>
+<body>
+  <main id="login" class="login-layout" hidden>
+    <section class="login-card" aria-labelledby="login-title">
+      <svg class="brand-logo" viewBox="45 84 1690 714" role="img" aria-label="Razom Healthcare">
+        <defs>
+          <filter id="remove-brand-background" color-interpolation-filters="sRGB">
+            <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 6 0 -.12"/>
+          </filter>
+        </defs>
+        <image href="/assets/razom-brand.jpeg" width="1774" height="887" filter="url(#remove-brand-background)"/>
+      </svg>
+      <h1 id="login-title">Sign in</h1>
+      <p id="login-copy">Enter your password to manage the Razom website.</p>
+      <form id="login-form">
+        <label for="password">Password</label>
+        <div class="password-field">
+          <input id="password" type="password" autocomplete="current-password" required maxlength="256">
+          <button type="button" id="reveal-password" aria-label="Show password">Show</button>
+        </div>
+        <label id="confirm-label" for="confirm" hidden>Confirm password</label>
+        <input id="confirm" type="password" autocomplete="new-password" maxlength="256" hidden>
+        <p id="login-error" class="message error" role="alert" hidden></p>
+        <button class="button primary" type="submit" id="sign-in">Sign in</button>
+      </form>
+    </section>
+    <div class="login-gradient" aria-hidden="true"></div>
+  </main>
+
+  <div id="studio" class="studio" hidden>
+    <aside class="sidebar">
+      <a class="studio-brand" href="#services"><span class="brand-mark" aria-hidden="true">R</span><span>Razom Healthcare<small>Content Studio</small></span></a>
+      <nav id="section-nav" aria-label="Content sections"></nav>
+      <div class="sidebar-end">
+        <a id="visit-site" href="http://localhost:4173/" target="_blank" rel="noopener">Visit website <span aria-hidden="true">↗</span></a>
+        <button type="button" id="sign-out">Sign out</button>
+      </div>
+    </aside>
+    <main class="workspace" id="workspace">
+      <header class="workspace-bar">
+        <div class="breadcrumb"><span>Content Studio</span><span aria-hidden="true">/</span><span id="crumb"></span></div>
+        <span class="save-state" id="save-state" aria-live="polite">All changes saved</span>
+      </header>
+      <div class="canvas">
+        <div class="page-heading">
+          <div>
+            <h1 id="page-title" tabindex="-1"></h1>
+            <p id="page-description"></p>
+          </div>
+          <a class="button secondary" id="preview" target="_blank" rel="noopener">View page <span aria-hidden="true">↗</span></a>
+        </div>
+        <div id="section-content"></div>
+        <div class="publish-bar">
+          <p class="message" id="publish-message" role="status"></p>
+          <button class="button primary" type="button" id="publish" disabled>Save changes</button>
+        </div>
+      </div>
+    </main>
+  </div>
+  <p id="startup" class="startup" role="status">Opening Content Studio…</p>
+  <dialog id="remove-dialog" aria-labelledby="remove-title">
+    <h2 id="remove-title">Remove this item?</h2>
+    <p>The change takes effect when you save.</p>
+    <form method="dialog">
+      <button class="button secondary" value="cancel" autofocus>Cancel</button>
+      <button class="button destructive" value="remove">Remove</button>
+    </form>
+  </dialog>
+  <dialog id="asset-dialog" aria-labelledby="asset-title">
+    <div class="dialog-heading">
+      <h2 id="asset-title">Choose an image</h2>
+      <button type="button" class="button secondary" id="close-assets">Close</button>
+    </div>
+    <div class="asset-tools">
+      <label>Search images <input type="search" id="asset-search" placeholder="Search by filename"></label>
+      <label>Upload an image <input type="file" id="upload-asset" accept="image/png,image/jpeg,image/webp"></label>
+    </div>
+    <p id="asset-message" class="message" role="status"></p>
+    <div id="asset-grid" class="asset-grid"></div>
+  </dialog>
+</body>
+</html>

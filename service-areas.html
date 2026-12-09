@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Service Areas | Razom Healthcare</title>
+  <meta name="description" content="Explore the Georgia communities served by Razom Healthcare.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="home-sections.css">
+  <link rel="stylesheet" href="information-pages.css">
+  <script src="content/cms-data.js" defer></script>
+  <script src="site-shell.js" defer></script>
+  <script src="cms-public.js" defer></script>
+  <script src="navigation.js" defer></script>
+  <script src="site-interactions.js" defer></script>
+  <script src="service-areas.js" defer></script>
+</head>
+<body data-page="service-areas-page">
+  <div data-site-part="header"></div>
+  <main>
+    <div class="page-banner service-areas-page-banner">
+      <img src="assets/service-areas-banner.jpg" alt="" fetchpriority="high">
+    </div>
+    <div class="information-heading page-width">
+      <p class="home-section-label">~Services Area</p>
+      <h1>Home Care Services Across Georgia</h1>
+    </div>
+    <ul class="county-directory page-width" id="county-directory" aria-label="Featured Georgia service areas" role="list"></ul>
+    <template id="county-card-template"><li class="county-card">
+        <div class="county-card-art" aria-hidden="true">
+          <div class="county-art-content">
+            <img class="county-art-map" src="assets/service-area-card.png" alt="" loading="lazy">
+            <img class="county-art-marker" src="assets/service-area-marker.svg" width="120" height="120" alt="" loading="lazy">
+          </div>
+        </div>
+        <div class="county-card-copy">
+          <img src="assets/service-area-pin.svg" width="38" height="38" alt="" loading="lazy">
+          <h2>Riverdale, Georgia</h2>
+          <p>Razom Healthcare’s home base</p>
+        </div>
+      </li></template>
+    <div class="county-load-more page-width" hidden>
+      <button class="button" type="button" aria-controls="county-directory" data-show-more-areas>Show more</button>
+    </div>
+    <div data-site-part="finalCare"></div>
+  </main>
+  <div data-site-part="footer"></div>
+</body>
+</html>
+

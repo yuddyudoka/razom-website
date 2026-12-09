@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blogs | Razom Healthcare</title>
+  <meta name="description" content="Read Razom Healthcare’s articles on recovery, independent living, and choosing home care.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="home-sections.css">
+  <link rel="stylesheet" href="blog.css">
+  <script src="content/cms-data.js" defer></script>
+  <script src="content/home-services.js" defer></script>
+  <script src="site-shell.js" defer></script>
+  <script src="cms-public.js" defer></script>
+  <script src="navigation.js" defer></script>
+  <script src="site-interactions.js" defer></script>
+  <script src="content/blog-posts.js" defer></script>
+  <script src="blog.js" defer></script>
+</head>
+<body data-page="blog">
+  <div data-site-part="header"></div>
+  <main>
+    <div class="page-banner blog-banner">
+      <img src="assets/blog-banner.jpg" alt="" fetchpriority="high">
+    </div>
+    <div class="blog-index-heading page-width">
+      <p>~BLOG</p>
+      <h1>Insights for Better Care<br class="blog-heading-break"> &amp; Living</h1>
+    </div>
+    <div class="blog-list page-width" aria-label="Blog articles">
+      <ul class="blog-grid" role="list"></ul>
+      <div class="blog-empty" role="status" hidden>
+        <span class="benefit-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+        </span>
+        <div><h2>No articles available right now</h2><p>Please check back for new articles from Razom Healthcare.</p></div>
+      </div>
+    </div>
+    <template id="blog-card">
+      <li>
+        <a class="blog-card">
+          <img class="blog-card-photo" alt="" loading="lazy">
+          <div class="blog-card-text">
+            <time></time>
+            <h2></h2>
+            <p></p>
+          </div>
+          <span class="blog-card-action">Read Article <img src="assets/blog-arrow.svg" alt="" width="24" height="24"></span>
+        </a>
+      </li>
+    </template>
+    <div data-site-part="finalCare"></div>
+  </main>
+  <div data-site-part="footer"></div>
+</body>
+</html>

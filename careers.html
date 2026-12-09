@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Careers | Razom Healthcare</title>
+  <meta name="description" content="Explore open caregiving positions at Razom Healthcare.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="home-sections.css">
+  <link rel="stylesheet" href="careers.css">
+  <script src="content/cms-data.js" defer></script>
+  <script src="content/home-services.js" defer></script>
+  <script src="site-shell.js" defer></script>
+  <script src="cms-public.js" defer></script>
+  <script src="navigation.js" defer></script>
+  <script src="site-interactions.js" defer></script>
+  <script src="content/careers.js" defer></script>
+  <script src="careers.js" defer></script>
+</head>
+<body data-page="careers">
+  <div data-site-part="header"></div>
+  <main>
+    <div class="page-banner careers-banner">
+      <img src="assets/careers-banner.png" alt="Three caregivers talking in a sunlit living room" fetchpriority="high">
+    </div>
+    <section class="careers-positions page-width" aria-labelledby="open-positions">
+      <div class="careers-intro">
+        <p class="home-section-label">~Career</p>
+        <h1 id="open-positions">Open positions</h1>
+        <p>We’re looking for curious, driven people to help shape what comes next.</p>
+      </div>
+      <ul class="careers-list" role="list"></ul>
+      <div class="careers-empty" role="status" hidden>
+        <span class="benefit-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18m-11 0v2h4v-2"/></svg>
+        </span>
+        <div>
+          <h2>No open positions right now</h2>
+          <p>Please check back for future opportunities with Razom Healthcare.</p>
+        </div>
+      </div>
+    </section>
+    <section class="careers-benefits" aria-label="Benefits of working at Razom">
+      <div class="careers-benefits-grid page-width">
+        <article class="benefit-card career-benefit">
+          <span class="benefit-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 8.6c0 4.1-4.9 7.5-8.8 10.7-3.9-3.2-8.8-6.6-8.8-10.7a4.6 4.6 0 0 1 8.8-1.9 4.6 4.6 0 0 1 8.8 1.9Z"/><path d="m8.7 12 2.1 2.1 4.5-4.5"/></svg>
+          </span>
+          <h2>Supportive Team</h2>
+          <p>Join a family-owned agency that truly values and supports its staff.</p>
+        </article>
+        <article class="benefit-card career-benefit">
+          <span class="benefit-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.4"/><path d="M6.5 12h.01m10.99 0h.01"/></svg>
+          </span>
+          <h2>Competitive Pay</h2>
+          <p>We offer excellent compensation to recognize your hard work and dedication.</p>
+        </article>
+        <article class="benefit-card career-benefit">
+          <span class="benefit-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.3 2"/></svg>
+          </span>
+          <h2>Flexible Hours</h2>
+          <p>Various shifts available to help you balance work and life.</p>
+        </article>
+        <article class="benefit-card career-benefit">
+          <span class="benefit-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5c-2.6-2-5.5-2.1-9-1.2v13c3.5-.9 6.4-.8 9 1.2 2.6-2 5.5-2.1 9-1.2v-13c-3.5-.9-6.4-.8-9 1.2Zm0 0v13"/></svg>
+          </span>
+          <h2>Training</h2>
+          <p>Ongoing education and nurse supervision to grow your clinical skills.</p>
+        </article>
+      </div>
+    </section>
+    <div data-site-part="finalCare"></div>
+  </main>
+  <div data-site-part="footer"></div>
+  <template id="career-role">
+    <li class="career-role">
+      <h2 class="career-title"><a></a></h2>
+      <p class="career-summary"></p>
+      <ul class="career-meta" role="list">
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <span class="career-workplace"></span>
+        </li>
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <span class="career-employment"></span>
+        </li>
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M7 12h.01M17 12h.01"/></svg>
+          <span class="career-pay"></span>
+        </li>
+      </ul>
+      <span class="career-arrow" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+      </span>
+    </li>
+  </template>
+</body>
+</html>

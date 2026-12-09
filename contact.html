@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us | Razom Healthcare</title>
+  <meta name="description" content="Contact Razom Healthcare about home care or find our location in Riverdale, Georgia.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="home-sections.css">
+  <link rel="stylesheet" href="form-pickers.css">
+  <link rel="stylesheet" href="contact.css">
+  <script src="content/cms-data.js" defer></script>
+  <script src="content/home-services.js" defer></script>
+  <script src="site-shell.js" defer></script>
+  <script src="cms-public.js" defer></script>
+  <script src="navigation.js" defer></script>
+  <script src="site-interactions.js" defer></script>
+  <script src="career-application-selects.js" defer></script>
+  <script src="contact.js" defer></script>
+</head>
+<body data-page="contact">
+  <div data-site-part="header"></div>
+  <main>
+    <div class="page-banner contact-banner">
+      <img src="assets/contact-banner.jpg" alt="" fetchpriority="high">
+    </div>
+    <div class="contact-columns page-width">
+      <section class="contact-details" aria-labelledby="contact-title">
+        <p class="home-section-label">~Get In Touch</p>
+        <h1 id="contact-title">We’re Here to Help</h1>
+        <p>Talk to us about home care services, coverage, or getting started.</p>
+        <div>
+          <h2>Call Us</h2>
+          <a href="tel:+17703294102">+1 (770) 329-4102</a>
+          <a href="tel:+14706516669">After hours · +1 (470) 651-6669</a>
+        </div>
+        <div>
+          <h2>Email Us</h2>
+          <a href="mailto:info@razomhealthcare.com">info@razomhealthcare.com</a>
+          <a href="mailto:razomhealthcarellc@gmail.com">razomhealthcarellc@gmail.com</a>
+        </div>
+        <div>
+          <h2>Our Office</h2>
+          <address><a href="https://www.google.com/maps/dir/?api=1&amp;destination=7803+Bar+Harbor+Drive%2C+Riverdale%2C+GA+30296" target="_blank" rel="noopener">7803 Bar Harbor Drive, Riverdale, GA 30296</a></address>
+          <p class="contact-office-note">Please call to confirm office hours before visiting.</p>
+        </div>
+      </section>
+
+      <section class="contact-consultation" aria-labelledby="consultation-title">
+        <h2 id="consultation-title">Request a Free Consultation</h2>
+        <p>Tell us how to reach you. Fields marked * are required.</p>
+        <form class="contact-form">
+          <label>First Name * <input name="firstName" autocomplete="given-name" placeholder="First name" maxlength="60" required></label>
+          <label>Last Name * <input name="lastName" autocomplete="family-name" placeholder="Last name" maxlength="60" required></label>
+          <label>Phone Number * <input name="phone" type="tel" autocomplete="tel" placeholder="+1 (770) 555-0123" maxlength="32" required></label>
+          <label>Email Address (optional) <input name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="160"></label>
+          <label>Service Interest *
+            <select name="service" required>
+              <option value="" disabled selected>Select a service</option>
+              <option>Companion Care</option>
+              <option>Live-In Home Care</option>
+              <option>Light Housekeeping</option>
+              <option>Medication Management</option>
+              <option>Senior Care</option>
+              <option>Appointments Escort</option>
+              <option>I’m not sure yet</option>
+            </select>
+          </label>
+          <label>ZIP Code * <input name="zip" autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}(-[0-9]{4})?" placeholder="e.g. 30296" maxlength="10" required></label>
+          <label class="contact-form-wide">County *
+            <select name="county" required>
+              <option value="" disabled selected>Select your county</option>
+              <option>Bartow County</option>
+              <option>Chattahoochee County</option>
+              <option>Cherokee County</option>
+              <option>Clayton County</option>
+              <option>Cobb County</option>
+              <option>Coweta County</option>
+              <option>DeKalb County</option>
+              <option>Douglas County</option>
+              <option>Fayette County</option>
+              <option>Forsyth County</option>
+              <option>Fulton County</option>
+              <option>Gwinnett County</option>
+              <option>Hall County</option>
+              <option>Harris County</option>
+              <option>Henry County</option>
+              <option>Marion County</option>
+              <option>Muscogee County</option>
+              <option>Newton County</option>
+              <option>Paulding County</option>
+              <option>Pike County</option>
+              <option>Rockdale County</option>
+              <option>Spalding County</option>
+              <option>Troup County</option>
+              <option>Walton County</option>
+              <option>White County</option>
+            </select>
+          </label>
+          <label class="contact-consent contact-form-wide"><input type="checkbox" name="consent" required> <span>I agree that Razom Healthcare may contact me about my inquiry. *</span></label>
+          <p class="contact-form-note">Please do not include medical details or sensitive personal information. Submitting opens an email draft for you to send.</p>
+          <button class="button" type="submit">Submit Request</button>
+          <p class="contact-form-status" role="status" hidden></p>
+        </form>
+      </section>
+    </div>
+
+    <section class="contact-location page-width" aria-labelledby="contact-location-title">
+      <h2 id="contact-location-title">Find Us in Riverdale</h2>
+      <iframe class="contact-map" title="Google map of Razom Healthcare at 7803 Bar Harbor Drive, Riverdale, Georgia"
+        src="https://www.google.com/maps?q=7803+Bar+Harbor+Dr%2C+Riverdale%2C+GA+30296&amp;z=17&amp;output=embed"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <a class="contact-directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=7803+Bar+Harbor+Drive%2C+Riverdale%2C+GA+30296" target="_blank" rel="noopener">Get directions in Google Maps</a>
+    </section>
+
+    <div data-site-part="finalCare"></div>
+  </main>
+  <div data-site-part="footer"></div>
+</body>
+</html>

@@ -1,0 +1,86 @@
+.contact-banner { --page-banner-position: center 36%; }
+
+.contact-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 488fr) minmax(0, 752fr);
+  align-items: start;
+  gap: 40px;
+  padding-block: 40px 80px;
+  color: #242026;
+}
+
+.contact-details { display: grid; gap: 24px; min-width: 0; }
+.contact-details h1, .contact-location h2 {
+  margin: 0;
+  font-size: 3rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.contact-details .home-section-label { margin: 0 0 -16px; font-size: .875rem; text-transform: uppercase; }
+.contact-details h2 { margin: 0 0 8px; font-size: 1.5rem; font-weight: 400; }
+.contact-details > p, .contact-details address { color: #68636b; font-size: 1.25rem; }
+.contact-details address { font-style: normal; }
+.contact-details a { display: block; width: fit-content; color: var(--violet); overflow-wrap: anywhere; }
+.contact-details a + a, .contact-office-note { margin-top: 8px; }
+.contact-details a:hover, .contact-directions { text-decoration: underline; text-underline-offset: .2em; }
+
+.contact-consultation {
+  padding: 32px;
+  background: #f5f3f6;
+  border-radius: 12px;
+}
+
+.contact-consultation h2 { margin: 0 0 16px; font-size: 1.875rem; font-weight: 500; }
+.contact-consultation > p, .contact-form-note { color: #68636b; }
+.contact-form { --application-field-height: 48px; --application-field-inset: 14px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 20px; }
+.contact-form label, .contact-form .career-application-field { display: grid; align-content: end; min-width: 0; gap: 8px; }
+.contact-form-wide, .contact-form-note, .contact-form button[type=submit], .contact-form-status { grid-column: 1 / -1; }
+.contact-form label { display: grid; gap: 8px; }
+.contact-form input:not([type="checkbox"]), .contact-form select, .contact-form .career-picker-button {
+  width: 100%;
+  min-height: var(--application-field-height);
+  padding: 10px var(--application-field-inset);
+  border: 1px solid #ded9e2;
+  border-radius: 8px;
+  background-color: var(--surface);
+  color: inherit;
+  font: inherit;
+}
+
+.contact-form .contact-consent { grid-template-columns: 20px minmax(0, 1fr); align-items: start; gap: 12px; }
+.contact-consent input { width: 20px; height: 20px; margin: 0; accent-color: var(--violet); }
+.contact-form-note { font-size: .875rem; }
+.contact-form button { border: 0; font-family: inherit; cursor: pointer; }
+
+.contact-location {
+  display: grid;
+  justify-items: center;
+  gap: 18px;
+  padding-block: 40px 80px;
+  text-align: center;
+  color: #242026;
+}
+
+.contact-map {
+  display: block;
+  width: 100%;
+  height: clamp(300px, 48vw, 500px);
+  border: 0;
+  border-radius: 12px;
+  background: #f5f3f6;
+}
+
+.contact-directions { color: var(--violet); }
+
+@media (max-width: 767px) {
+  .contact-columns { grid-template-columns: minmax(0, 1fr); gap: 32px; padding-block: 32px 48px; }
+  .contact-details h1, .contact-location h2 { font-size: 2.5rem; }
+  .contact-details > p, .contact-details address { font-size: 1rem; }
+  .contact-consultation { padding: 16px; }
+  .contact-form { --application-field-height: 52px; --application-field-inset: 12px; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .contact-form button[type=submit] { font-weight: 400; }
+  .contact-form button[type=submit]:disabled { border: 1px solid #d8c8e1; background: #f0e8f4; color: #654971; cursor: not-allowed; }
+  .contact-consultation h2 { font-size: 1.5rem; }
+  .contact-location { padding-block: 0 48px; }
+}
