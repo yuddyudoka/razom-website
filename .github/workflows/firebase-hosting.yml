@@ -18,8 +18,8 @@ jobs:
     runs-on: ubuntu-latest
     env:
       RAZOM_FIREBASE_PROJECT_ID: razom-healthcare-llc
-      RAZOM_CLOUD_CMS_ENABLED: ${{ vars.RAZOM_CLOUD_CMS_ENABLED }}
-      RAZOM_MEDIA_UPLOAD_URL: ${{ vars.RAZOM_MEDIA_UPLOAD_URL }}
+      RAZOM_CLOUD_CMS_ENABLED: "true"
+      RAZOM_MEDIA_UPLOAD_URL: https://razom-media-upload.4udoka.workers.dev/
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -34,8 +34,11 @@ jobs:
         uses: google-github-actions/auth@v3
         with:
           create_credentials_file: false
+          token_format: access_token
+          access_token_lifetime: 600s
+          service_account: razom-hosting-ci@razom-healthcare-llc.iam.gserviceaccount.com
           workload_identity_provider: projects/1082166684590/locations/global/workloadIdentityPools/razom-github/providers/main
       - name: Deploy to Firebase
         env:
-          RAZOM_HOSTING_ACCESS_TOKEN: ${{ steps.auth.outputs.auth_token }}
+          RAZOM_HOSTING_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
         run: node firebase/deploy-hosting.cjs
