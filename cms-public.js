@@ -28,7 +28,8 @@
     return fragment;
   }
 
-  copy(".hero-content h1", content.site.heroTitle);
+  const hero = document.querySelector("#hero-title");
+  if (hero && hero.textContent !== content.site.heroTitle) copy("#hero-title", content.site.heroTitle);
   copy(".hero-content > p:first-of-type", content.site.heroCopy);
   copy(".final-care-inner h2", content.site.finalTitle);
   copy(".final-care-inner p", content.site.finalCopy);
@@ -64,7 +65,7 @@
     copy(".service-areas .home-section-label", content.areas.homeLabel);
     copy("#service-areas-title", content.areas.homeHeading);
     copy(".service-areas .button", content.areas.buttonLabel);
-    document.querySelector(".coverage-map img").src = content.areas.mapImage;
+    setSiteImage(document.querySelector(".coverage-map img"), content.areas.mapImage);
     areaPins.replaceChildren(...content.areas.items.filter(area => area.showPin).map(area => {
       const pin = create("li");
       pin.id = "county-" + area.id;

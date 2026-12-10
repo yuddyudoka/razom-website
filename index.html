@@ -3,7 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Razom Healthcare</title>
+  <title>In-Home Care in Georgia | Razom Healthcare</title>
+  <meta name="description" content="Razom Healthcare provides personalized in-home care for seniors and adults across 25 Georgia counties. Call our Riverdale team to discuss your care needs.">
+  <script>
+    if (!location.hash && !document.hidden && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('has-hero-intro');
+      window.setTimeout(() => document.documentElement.classList.remove('has-hero-intro'), 4200);
+    }
+  </script>
   <link rel="stylesheet" href="styles.css">
   <script src="content/cms-data.js" defer></script>
   <script src="content/home-services.js" defer></script>
@@ -14,15 +21,33 @@
   <link rel="stylesheet" href="home-sections.css">
   <script src="service-cards.js" defer></script>
   <script src="home-sections.js" defer></script>
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon.png">
+  <link rel="canonical" href="https://razom-healthcare-llc.web.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Razom Healthcare">
+  <meta property="og:title" content="In-Home Care in Georgia | Razom Healthcare">
+  <meta property="og:description" content="Razom Healthcare provides personalized in-home care for seniors and adults across 25 Georgia counties. Call our Riverdale team to discuss your care needs.">
+  <meta property="og:image" content="https://razom-healthcare-llc.web.app/assets/social-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Razom Healthcare branding beside a caregiver speaking with an older woman">
+  <meta property="og:url" content="https://razom-healthcare-llc.web.app/">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://razom-healthcare-llc.web.app/#organization","name":"Razom Healthcare","legalName":"Razom Healthcare, LLC","url":"https://razom-healthcare-llc.web.app/","logo":"https://razom-healthcare-llc.web.app/assets/favicon.png","telephone":"+1-770-329-4102","email":"info@razomhealthcare.com","address":{"@type":"PostalAddress","streetAddress":"7803 Bar Harbor Drive","addressLocality":"Riverdale","addressRegion":"GA","postalCode":"30296","addressCountry":"US"},"areaServed":{"@type":"AdministrativeArea","name":"Georgia"}}</script>
 </head>
 <body data-page="home">
+  <div class="hero-intro" aria-hidden="true">
+    <p class="hero-intro-welcome">Welcome to Razom</p>
+    <span class="hero-intro-percent">0%</span>
+  </div>
   <div data-site-part="header"></div>
   <main>
     <section class="hero" aria-labelledby="hero-title">
-      <video class="hero-photo" data-background-video="assets/home-hero-motion.mp4" data-mobile-video="assets/home-hero-motion-mobile.mp4" poster="assets/home-care.png" muted playsinline loop preload="none" aria-hidden="true"></video>
+      <img class="hero-still" src="assets/web/home-care.png.webp" data-original-src="assets/home-care.png" width="1672" height="941" alt="" fetchpriority="high">
+      <video class="hero-photo" data-background-video="assets/home-hero-motion.mp4" data-mobile-video="assets/home-hero-motion-mobile.mp4" muted playsinline loop preload="auto" disablepictureinpicture disableremoteplayback aria-hidden="true"></video>
       <div class="page-width">
         <div class="hero-content">
-          <h1 id="hero-title">Helping Your Loved Ones Live Better</h1>
+          <h1 id="hero-title">Compassionate In-Home Care<br class="hero-title-break"> in Georgia</h1>
           <p>At Razom Healthcare, we provide compassionate, personalized home care services that help seniors and individuals who need additional support live safely, comfortably,</p>
           <div class="hero-actions">
             <a class="button" href="tel:+17703294102">Call Us Now – +1 (770) 329-4102</a>
@@ -32,10 +57,11 @@
         </div>
       </div>
     </section>
+    <script src="hero-entry.js"></script>
     <div data-site-part="metrics"></div>
     <div class="google-review-badge page-width">
       <a href="https://www.google.com/search?q=razom+healthcare+llc%2C+bar+harbor+drive%2C+riverdale%2C+ga#lrd=0x88f4fbe492fe9ae7:0x1ea8078a5fc58028,3,,," target="_blank" rel="noopener">
-        <img src="assets/google-review-badge.png" width="360" height="210" alt="Read Razom Healthcare reviews on Google">
+        <img src="assets/google-review-badge.png" width="360" height="210" alt="Read Razom Healthcare reviews on Google" loading="lazy">
       </a>
     </div>
     <section class="services page-width" id="services" aria-labelledby="services-title" data-service-view="home" hidden>
@@ -50,7 +76,7 @@
     </section>
     <section class="care-approach" id="about" aria-label="Our approach to home care">
       <div class="care-approach-stage">
-        <img class="care-approach-photo" src="assets/care-support.png" width="1774" height="887" alt="" loading="lazy">
+        <img class="care-approach-photo" src="assets/web/care-support.png.webp" data-original-src="assets/care-support.png" width="1774" height="887" alt="" loading="lazy">
         <div class="care-approach-content page-width">
           <div class="care-approach-card">
             <p>At Razom Healthcare, we believe quality care goes beyond everyday assistance. Our compassionate caregivers provide personalized support that helps seniors feel safe, valued, and comfortable while maintaining their independence and dignity at home.</p>
@@ -92,7 +118,7 @@
             </div>
           </article>
         </div>
-        <img class="care-benefits-photo" src="assets/care-benefits.png" alt="A caregiver and an older woman tending a potted plant together" width="800" height="966" loading="lazy">
+        <img class="care-benefits-photo" src="assets/web/care-benefits.png.webp" data-original-src="assets/care-benefits.png" alt="A caregiver and an older woman tending a potted plant together" width="800" height="966" loading="lazy">
         <div class="benefit-column">
           <article class="benefit-card">
             <span class="benefit-icon" aria-hidden="true">
@@ -119,7 +145,7 @@
       <p class="home-section-label">~Service Areas</p>
       <h2 id="service-areas-title">Our Compassionate Home Care Closer to You</h2>
       <div class="coverage-map">
-        <img src="assets/revised-service-map.png" width="2880" height="1764" alt="" loading="lazy">
+        <img src="assets/web/revised-service-map.png.webp" data-original-src="assets/revised-service-map.png" width="2880" height="1764" alt="" loading="lazy">
         <ul class="coverage-counties" aria-label="Featured Georgia counties"></ul>
       </div>
       <a class="button" href="service-areas.html">View All Service Areas</a>

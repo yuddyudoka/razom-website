@@ -18,12 +18,25 @@
   <script src="content/careers.js" defer></script>
   <script src="career-application-selects.js" defer></script>
   <script src="career-detail.js" defer></script>
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Razom Healthcare">
+  <meta property="og:title" content="Job Details | Razom Healthcare">
+  <meta property="og:description" content="Explore caregiving opportunities with Razom Healthcare.">
+  <meta property="og:image" content="https://razom-healthcare-llc.web.app/assets/social-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Razom Healthcare branding beside a caregiver speaking with an older woman">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body data-page="career-detail">
   <div data-site-part="header"></div>
   <main>
     <div class="page-banner careers-banner">
-      <img src="assets/careers-banner.png" alt="Three caregivers talking in a sunlit living room" width="1774" height="887" fetchpriority="high">
+      <picture>
+        <source media="(max-width: 767px)" srcset="assets/web/careers-banner.png.mobile.webp">
+        <img src="assets/web/careers-banner.png.webp" alt="Three caregivers talking in a sunlit living room" width="1774" height="887" fetchpriority="high">
+      </picture>
     </div>
     <div class="career-detail page-width" data-career-detail hidden>
       <aside class="career-detail-summary" aria-labelledby="job-title">

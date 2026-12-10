@@ -159,10 +159,5 @@ function enhanceApplicationSelect(select) {
   dialog?.addEventListener("close", closeMenu);
   (scroller || window).addEventListener("scroll", () => { if (!menu.hidden) positionMenu(); }, { passive: true });
   select.addEventListener("change", syncValue);
-  select.addEventListener("invalid", (event) => {
-    event.preventDefault();
-    trigger.setAttribute("aria-invalid", "true");
-    trigger.focus();
-  });
   syncValue();
 }

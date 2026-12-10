@@ -5,9 +5,10 @@ const path = require("node:path");
 const root = path.resolve(process.env.RAZOM_PREVIEW_ROOT || path.join(__dirname, ".."));
 const allowed = new Map([
   [".html", "text/html; charset=utf-8"], [".css", "text/css; charset=utf-8"],
-  [".js", "text/javascript; charset=utf-8"], [".png", "image/png"],
+  [".js", "text/javascript; charset=utf-8"], [".mjs", "text/javascript; charset=utf-8"], [".png", "image/png"],
   [".jpeg", "image/jpeg"], [".jpg", "image/jpeg"], [".svg", "image/svg+xml"],
   [".woff2", "font/woff2"], [".txt", "text/plain; charset=utf-8"],
+  [".xml", "application/xml; charset=utf-8"], [".json", "application/json; charset=utf-8"],
   [".mp4", "video/mp4"], [".webp", "image/webp"], [".avif", "image/avif"],
 ]);
 
@@ -17,18 +18,20 @@ http.createServer(async (request, response) => {
     return;
   }
   try {
-    let pathname = decodeURIComponent(new URL(request.url, "http://localhost").pathname);
+    const url = new URL(request.url, "http://localhost");
+    let pathname = decodeURIComponent(url.pathname);
+    if (pathname === "/index.html") {
+      response.writeHead(301, { Location: "/" + url.search }).end();
+      return;
+    }
     if (pathname === "/") pathname = "/index.html";
     if (pathname === "/services") pathname = "/services.html";
     const file = path.resolve(root, "." + pathname);
     const relative = path.relative(root, file);
     const type = allowed.get(path.extname(file));
-    if (!type || relative.startsWith("..") || path.isAbsolute(relative)) {
-      response.writeHead(404).end();
-      return;
-    }
+    if (!type || relative.startsWith("..") || path.isAbsolute(relative)) throw new Error("Not found");
     const stat = await fs.promises.stat(file);
-    if (!stat.isFile()) { response.writeHead(404).end(); return; }
+    if (!stat.isFile()) throw new Error("Not found");
     const headers = { "Content-Type": type, "Content-Length": stat.size, "Cache-Control": "no-store" };
     let readOptions;
     if (type === "video/mp4") {
@@ -51,6 +54,9 @@ http.createServer(async (request, response) => {
     if (request.method === "HEAD") response.end();
     else fs.createReadStream(file, readOptions).on("error", () => response.destroy()).pipe(response);
   } catch {
-    response.writeHead(404).end();
+    const acceptsPage = request.headers.accept?.includes("text/html") || !path.extname(request.url.split("?")[0]);
+    const page = acceptsPage ? await fs.promises.readFile(path.join(root, "404.html")).catch(() => null) : null;
+    response.writeHead(404, page ? { "Content-Type": allowed.get(".html"), "Content-Length": page.length } : {});
+    response.end(request.method === "HEAD" ? undefined : page);
   }
 }).listen(Number(process.env.RAZOM_PREVIEW_PORT || 4173), process.env.RAZOM_PREVIEW_HOST || "127.0.0.1");

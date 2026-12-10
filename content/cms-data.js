@@ -350,11 +350,11 @@ const razomContent = {
           },
           {
             "question": "What happens during the first visit?",
-            "answer": "A licensed nurse conducts a free in-home assessment to evaluate your loved one’s needs, review medical history, and design a personalised care plan. You will meet your assigned caregiver before care begins."
+            "answer": "We start with a free consultation to discuss your care needs. A separate in-home assessment with a licensed nurse is a paid step for private-pay clients. If you already have an approved care plan, let us know during the consultation."
           },
           {
             "question": "Is the initial consultation free?",
-            "answer": "Yes — the in-home assessment and care consultation are completely free with no obligation. Call [+1 (770) 329-4102](tel:+17703294102) or submit a callback request to schedule yours."
+            "answer": "Yes, the initial consultation is free and there is no obligation. The separate in-home nurse assessment is paid for private-pay clients. Call [+1 (770) 329-4102](tel:+17703294102) or request a callback to schedule a consultation."
           }
         ]
       },
@@ -828,7 +828,7 @@ const razomContent = {
     ]
   },
   "site": {
-    "heroTitle": "Helping Your Loved Ones Live Better",
+    "heroTitle": "Compassionate In-Home Care in Georgia",
     "heroCopy": "At Razom Healthcare, we provide compassionate, personalized home care services that help seniors and individuals who need additional support live safely, comfortably,",
     "finalTitle": "Your Loved Ones Deserve Care That Feels Like Family",
     "finalCopy": "Take the first step toward personalized care, comfort, and peace of mind.",

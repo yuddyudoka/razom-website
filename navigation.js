@@ -1,10 +1,6 @@
 const header = document.querySelector(".site-header");
 const menu = document.querySelector(".menu-button");
 const navigation = document.querySelector("#site-nav");
-const headerPhoto = document.querySelector("main > :is(.hero, .page-banner):first-child");
-document.body.classList.toggle("has-header-photo", Boolean(headerPhoto));
-const mobileLayout = window.matchMedia("(max-width: 1100px)");
-
 function setMenuOpen(open) {
   navigation.hidden = mobileLayout.matches && !open;
   header.classList.toggle("is-menu-open", mobileLayout.matches && open);

@@ -2,8 +2,7 @@ const jobId = new URLSearchParams(location.search).get("role");
 const job = careerRoles.find((role) => role.id === jobId && role.status === "open");
 
 if (job) {
-  document.title = job.title + " | Razom Healthcare";
-  document.querySelector('meta[name="description"]').content = job.summary;
+  detailMetadata(job.title, job.summary, "/career-detail.html?role=" + encodeURIComponent(job.id));
   document.querySelector("#job-title").textContent = job.title;
   document.querySelector("[data-job-summary]").textContent = job.summary;
   document.querySelector("[data-job-workplace]").textContent = job.workplace;
@@ -17,6 +16,11 @@ if (job) {
   position.replaceChildren(...openRoles.map((role) => new Option(role.title, role.id)));
   position.value = job.id;
   form.querySelectorAll("select").forEach(enhanceApplicationSelect);
+  showFormErrors(form, {
+    firstName: "Enter your first name.", lastName: "Enter your last name.", phone: "Enter your phone number.",
+    email: "Enter your email address.", location: "Enter your city or county.",
+    experience: "Select your caregiving experience.", certification: "Select your certification or choose ‘None’.",
+  });
   const outsideApplication = (event) => {
     const bounds = application.getBoundingClientRect();
     return event.target === application && (event.clientX < bounds.left || event.clientX > bounds.right ||
@@ -64,5 +68,6 @@ if (job) {
   addEventListener("pageshow", updateStickyApply);
   updateStickyApply();
 } else {
+  noindexUnavailableDetail();
   document.querySelector("[data-career-unavailable]").hidden = false;
 }

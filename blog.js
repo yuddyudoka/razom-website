@@ -32,7 +32,7 @@ function renderBlogCards(posts) {
     link.href = "blog-detail.html?post=" + encodeURIComponent(post.slug);
     link.setAttribute("aria-label", "Read article: " + post.title);
     const photo = entry.querySelector(".blog-card-photo");
-    photo.src = post.image.src;
+    photo.src = siteImage(post.image.src);
     photo.alt = post.image.alt || "";
     entry.querySelector(".blog-card-action").firstChild.textContent = razomContent.blog.linkLabel + " ";
     setPostDate(entry.querySelector("time"), post.publishedAt);
@@ -69,6 +69,7 @@ function renderArticleBlock(block) {
 
 function renderBlogArticle(post) {
   if (!post) {
+    noindexUnavailableDetail();
     document.querySelector(".blog-unavailable").hidden = false;
     return;
   }
@@ -76,12 +77,18 @@ function renderBlogArticle(post) {
   const article = document.querySelector(".blog-article");
   const photo = post.heroImage?.src ? post.heroImage : post.image;
   const image = article.querySelector(".blog-article-photo");
-  document.title = post.title + " | Razom Healthcare";
-  document.querySelector('meta[name="description"]').content = post.summary;
+  detailMetadata(post.title, post.summary, "/blog-detail.html?post=" + encodeURIComponent(post.slug), {
+    "@type": "BlogPosting",
+    headline: post.title,
+    description: post.summary,
+    datePublished: post.publishedAt,
+    publisher: { "@type": "Organization", name: "Razom Healthcare" },
+    image: new URL(siteImage(photo.src), new URL("/", document.querySelector('meta[property="og:image"]').content)).href,
+  });
   article.querySelector("h1").textContent = post.title;
   article.querySelector(".blog-article-heading p").textContent = post.summary;
   setPostDate(article.querySelector("time"), post.publishedAt);
-  image.src = photo.src;
+  image.src = siteImage(photo.src);
   image.alt = photo.alt;
   article.querySelector(".blog-article-body").replaceChildren(...post.body.map(renderArticleBlock));
   article.hidden = false;

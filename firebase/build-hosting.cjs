@@ -1,5 +1,6 @@
 const fs = require("node:fs");
 const path = require("node:path");
+const { writeSearchFiles } = require("./site-index.cjs");
 const root = path.resolve(__dirname, "..");
 const output = path.join(root, ".hosting");
 const scriptTag = /  <script src="([^"]+)" defer><\/script>\r?\n/g;
@@ -32,19 +33,24 @@ for (const entry of fs.readdirSync(root,{withFileTypes:true})) {
     fs.writeFileSync(path.join(output,entry.name),content);
     continue;
   }
-  if (!entry.name.endsWith(".html") || !cloudCms) {
+  if (!entry.name.endsWith(".html") || !cloudCms || entry.name === "404.html") {
     fs.copyFileSync(source,path.join(output,entry.name));
     continue;
   }
   const html = fs.readFileSync(source,"utf8");
   const scripts = [...html.matchAll(scriptTag)].map(match=>match[1]);
   if (scripts[0] !== "content/cms-data.js") throw new Error("Missing base CMS script in " + entry.name);
+  const early = new Set(["content/cms-data.js", "site-shell.js", "navigation.js", "site-interactions.js"]);
+  const coreScripts = scripts.filter(script => early.has(script));
+  const contentScripts = scripts.filter(script => !early.has(script));
   fs.writeFileSync(path.join(output,entry.name),html.replace(scriptTag,"").replace("</head>",
-    '  <script src="content/cms-data.js" defer></script>\n' +
-    '  <script src="cloud-public.js" data-page-scripts="' + scripts.slice(1).join(" ") + '" defer></script>\n</head>'));
+    coreScripts.map(script => '  <script src="' + script + '" defer></script>\n').join("") +
+    '  <script src="cloud-content.js" defer></script>\n' +
+    '  <script src="cloud-public.js" data-page-scripts="' + contentScripts.join(" ") + '" defer></script>\n</head>'));
 }
 if (cloudCms) {
   fs.appendFileSync(path.join(output,"blog.css"),"\n.blog-article-video { display:block; width:100%; max-height:65vh; background:#28182d; border-radius:12px; margin-bottom:24px; }\n");
+  fs.copyFileSync(path.join(__dirname,"cloud-content.js"),path.join(output,"cloud-content.js"));
   fs.copyFileSync(path.join(__dirname,"cloud-public.js"),path.join(output,"cloud-public.js"));
   fs.writeFileSync(path.join(output,"firebase-settings.json"),JSON.stringify({
     projectId, uploadUrl,
@@ -57,9 +63,10 @@ if (cloudCms) {
     let contents = fs.readFileSync(source,"utf8");
     if (name === "index.html") {
       contents = contents.replace(/href="\/admin.css"/,'href="/admin/admin.css"')
+        .replace('</head>', '  <link rel="icon" type="image/png" href="/assets/favicon.png">\n</head>')
         .replace('/schema.js','/admin/schema.js')
         .replace('<script src="/admin.js" defer></script>',
-          '<script src="/content/cms-data.js" defer></script>\n  <script src="/admin/cloud-admin.js" defer></script>\n  <script src="/admin/admin.js" defer></script>')
+          '<script src="/content/cms-data.js" defer></script>\n  <script src="/cloud-content.js" defer></script>\n  <script src="/admin/cloud-admin.js" defer></script>\n  <script src="/admin/admin.js" defer></script>')
         .replace('<label for="password">Password</label>',
           '<label for="admin-email">Email address</label>\n        <input id="admin-email" type="email" autocomplete="username" required>\n        <label for="password">Password</label>')
         .replace('href="http://localhost:4173/"','href="/"');
@@ -103,4 +110,5 @@ if (cloudCms) {
   }
   fs.copyFileSync(path.join(__dirname,"cloud-admin.js"),path.join(admin,"cloud-admin.js"));
 }
+writeSearchFiles(root, output);
 console.log("Built Firebase Hosting files.");

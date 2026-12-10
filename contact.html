@@ -17,12 +17,24 @@
   <script src="site-interactions.js" defer></script>
   <script src="career-application-selects.js" defer></script>
   <script src="contact.js" defer></script>
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon.png">
+  <link rel="canonical" href="https://razom-healthcare-llc.web.app/contact.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Razom Healthcare">
+  <meta property="og:title" content="Contact Us | Razom Healthcare">
+  <meta property="og:description" content="Contact Razom Healthcare about home care or find our location in Riverdale, Georgia.">
+  <meta property="og:image" content="https://razom-healthcare-llc.web.app/assets/social-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Razom Healthcare branding beside a caregiver speaking with an older woman">
+  <meta property="og:url" content="https://razom-healthcare-llc.web.app/contact.html">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body data-page="contact">
   <div data-site-part="header"></div>
   <main>
     <div class="page-banner contact-banner">
-      <img src="assets/contact-banner.jpg" alt="" fetchpriority="high">
+      <img src="assets/contact-banner.jpg" alt="" fetchpriority="high" width="1774" height="887">
     </div>
     <div class="contact-columns page-width">
       <section class="contact-details" aria-labelledby="contact-title">
@@ -49,7 +61,8 @@
       <section class="contact-consultation" aria-labelledby="consultation-title">
         <h2 id="consultation-title">Request a Free Consultation</h2>
         <p>Tell us how to reach you. Fields marked * are required.</p>
-        <form class="contact-form">
+        <p class="emergency-notice" id="consultation-emergency">This website is not monitored for emergencies. For a medical emergency, <a href="tel:911">call 911</a>.</p>
+        <form class="contact-form" aria-labelledby="consultation-title" aria-describedby="consultation-emergency">
           <label>First Name * <input name="firstName" autocomplete="given-name" placeholder="First name" maxlength="60" required></label>
           <label>Last Name * <input name="lastName" autocomplete="family-name" placeholder="Last name" maxlength="60" required></label>
           <label>Phone Number * <input name="phone" type="tel" autocomplete="tel" placeholder="+1 (770) 555-0123" maxlength="32" required></label>
@@ -107,7 +120,7 @@
 
     <section class="contact-location page-width" aria-labelledby="contact-location-title">
       <h2 id="contact-location-title">Find Us in Riverdale</h2>
-      <iframe class="contact-map" title="Google map of Razom Healthcare at 7803 Bar Harbor Drive, Riverdale, Georgia"
+      <iframe class="contact-map" loading="lazy" title="Google map of Razom Healthcare at 7803 Bar Harbor Drive, Riverdale, Georgia"
         src="https://www.google.com/maps?q=7803+Bar+Harbor+Dr%2C+Riverdale%2C+GA+30296&amp;z=17&amp;output=embed"
         referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       <a class="contact-directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=7803+Bar+Harbor+Drive%2C+Riverdale%2C+GA+30296" target="_blank" rel="noopener">Get directions in Google Maps</a>

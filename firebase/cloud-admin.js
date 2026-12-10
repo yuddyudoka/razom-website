@@ -58,7 +58,7 @@
     const ref = dbSdk.doc(db,"publicContent","razom");
     if (route === "/api/content" && !posting) {
       const current = (await dbSdk.getDocFromServer(ref)).data();
-      return current ? {revision:current.revision,content:JSON.parse(current.payload)}
+      return current ? {revision:current.revision,content:normalizePublishedContent(JSON.parse(current.payload))}
         : {revision:"bundled",content:structuredClone(razomContent)};
     }
     if (route === "/api/content" && posting) {

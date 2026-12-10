@@ -54,11 +54,11 @@
       fields:[title("title","Category name"),slug(),many("items","Questions and answers",group(null,"Question",[
         title("question","Question"),long("answer","Answer",{required:true,help:"Optional links use [label](https://example.com). Phone and email links use tel: and mailto:."}),
       ]),"Add question")]},
-    {id:"testimonials", label:"Testimonials", icon:"chat", singular:"testimonial", list:"items", href:"index.html#testimonials-title",
+    {id:"testimonials", label:"Testimonials", icon:"chat", singular:"testimonial", list:"items", href:"./#testimonials-title",
       description:"Manage the reviews shown in the homepage carousel.",
       settings:[text("label","Home pre-heading"),title("heading","Home section heading")],
       fields:[title("name","Reviewer name"),text("attribution","Attribution"),text("initials","Initials"),long("quote","Quote",{required:true}),field("url","Review link","https")]},
-    {id:"site", label:"Site copy", icon:"site", href:"index.html",
+    {id:"site", label:"Site copy", icon:"site", href:"./",
       description:"Edit the homepage hero, shared call to action and footer tagline.",
       settings:[title("heroTitle","Homepage hero heading"),long("heroCopy","Homepage hero description"),title("finalTitle","Final CTA heading"),long("finalCopy","Final CTA description"),long("footerTagline","Footer tagline")]},
   ];

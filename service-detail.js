@@ -13,12 +13,22 @@ function renderDetailFacts(selector, facts) {
 
 function renderServiceDetail(service, detail) {
   const image = document.querySelector(".service-detail-photo");
-  document.title = service.title + " | Razom Healthcare";
-  document.querySelector('meta[name="description"]').content = service.summary;
+  const route = requestedService === "personal-care" ? "/personal-care.html"
+    : "/service-detail.html?service=" + encodeURIComponent(requestedService);
+  detailMetadata(service.title, service.summary, route, {
+    "@type": "Service",
+    name: service.title,
+    description: service.summary,
+    provider: { "@type": "Organization", name: "Razom Healthcare" },
+    areaServed: { "@type": "AdministrativeArea", name: "Georgia" },
+  });
   document.querySelector(".service-detail-intro h1").textContent = service.title;
   document.querySelector(".service-detail-intro p").textContent = service.summary;
   const photo = detail.image?.src ? detail.image : service.image;
-  image.src = photo.src;
+  const mobileSource = image.previousElementSibling;
+  const mobileImage = mobileServiceImages.get(photo.src);
+  if (mobileSource?.tagName === "SOURCE" && mobileImage) mobileSource.srcset = mobileImage;
+  image.src = siteImage(photo.src);
   image.alt = detail.imageAlt || photo.alt || service.image.alt;
   document.querySelector("#detail-definition").textContent = detail.definitionHeading || "What is " + service.title + " from Razom Healthcare?";
   document.querySelector("[data-definition]").textContent = detail.definition;
@@ -69,5 +79,6 @@ const selectedService = catalogService || (serviceDetail?.image ? serviceDetail 
 if (selectedService && serviceDetail) {
   renderServiceDetail(selectedService, serviceDetail);
 } else {
+  noindexUnavailableDetail();
   document.querySelector("[data-service-unavailable]").hidden = false;
 }

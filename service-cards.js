@@ -18,10 +18,9 @@ function renderServices(content) {
     title.id = "service-" + service.id;
     title.textContent = service.title;
     card.setAttribute("aria-labelledby", title.id);
-    image.addEventListener("error", () => { image.hidden = true; });
     const arrow = card.querySelector(".service-details img");
     arrow.addEventListener("error", () => { arrow.hidden = true; });
-    image.src = service.image.src;
+    setSiteImage(image, service.image.src);
     image.alt = service.image.alt;
     card.querySelector(".service-summary").textContent = service.summary;
 

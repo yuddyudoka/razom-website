@@ -9,7 +9,7 @@
         encodeURIComponent(projectId) + "/databases/(default)/documents/publicContent/razom",{signal});
       if (!response.ok) return;
       const document = await response.json();
-      const content = JSON.parse(document.fields.payload.stringValue);
+      const content = normalizePublishedContent(JSON.parse(document.fields.payload.stringValue));
       if (Object.keys(razomContent).every(key=>content[key] && typeof content[key] === "object")) {
         for (const key of Object.keys(razomContent)) razomContent[key] = content[key];
       }
