@@ -94,3 +94,23 @@ const parentPages = { "service-detail": "services", "career-detail": "careers", 
 const navigationPage = parentPages[currentPage] || currentPage;
 document.querySelector('.site-header [data-page="' + navigationPage + '"]')
   ?.setAttribute("aria-current", navigationPage === currentPage ? "page" : "location");
+
+const accessibilityWidget = document.createElement("script");
+accessibilityWidget.src = "https://cdn.userway.org/widget.js";
+accessibilityWidget.dataset.account = "m1Y1yHo0MY";
+accessibilityWidget.async = true;
+document.head.append(accessibilityWidget);
+
+function loadRazomChat() {
+  window.Tawk_API ||= {};
+  window.Tawk_LoadStart = new Date();
+  const script = document.createElement("script");
+  script.async = true;
+  script.src = "https://embed.tawk.to/6b1f5c55673c6943eaeba76c/1k9p81c05";
+  script.charset = "UTF-8";
+  script.crossOrigin = "anonymous";
+  document.head.append(script);
+}
+
+if (document.readyState === "complete") loadRazomChat();
+else window.addEventListener("load", loadRazomChat, { once: true });
