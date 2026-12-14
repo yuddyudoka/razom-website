@@ -1,6 +1,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const vm = require("node:vm");
+const { renderPublicPages, serviceUrl } = require("./public-pages.cjs");
 
 const siteOrigin = "https://razom-healthcare-llc.web.app";
 const mainPages = ["/", "/about.html", "/services.html", "/service-areas.html", "/careers.html",
@@ -9,9 +10,11 @@ const mainPages = ["/", "/about.html", "/services.html", "/service-areas.html", 
 function writeSearchFiles(root, output) {
   const snapshot = fs.readFileSync(path.join(root, "content/cms-data.js"), "utf8");
   const content = vm.runInNewContext(`${snapshot}\nrazomContent`, {}, { timeout: 1000 });
+  const areaPaths = root === output ? content.areas.items.filter(area => area.inDirectory).map(area => "/service-areas/" + area.id + "/") : renderPublicPages(root, output, content);
   const paths = [
     ...mainPages,
-    ...content.services.items.filter(item => item.listed).map(item => "/service-detail.html?service=" + encodeURIComponent(item.id)),
+    ...areaPaths,
+    ...content.services.items.filter(item => item.listed).map(item => serviceUrl(item.id)),
     ...content.blog.items.filter(item => item.status === "published").map(item => "/blog-detail.html?post=" + encodeURIComponent(item.slug)),
     ...content.careers.items.filter(item => item.status === "open").map(item => "/career-detail.html?role=" + encodeURIComponent(item.id)),
   ];

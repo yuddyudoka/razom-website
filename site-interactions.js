@@ -17,10 +17,11 @@ function detailMetadata(title, summary, route, schema) {
   socialUrl.content = url;
   if (!socialUrl.isConnected) document.head.append(socialUrl);
   if (schema) {
-    const markup = document.createElement("script");
+    const markup = document.querySelector("#detail-schema") || document.createElement("script");
+    markup.id = "detail-schema";
     markup.type = "application/ld+json";
     markup.textContent = JSON.stringify({ "@context": "https://schema.org", url, ...schema });
-    document.head.append(markup);
+    if (!markup.isConnected) document.head.append(markup);
   }
 }
 

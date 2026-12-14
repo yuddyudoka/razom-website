@@ -1,10 +1,17 @@
 (() => {
-  const scripts = document.currentScript.dataset.pageScripts.split(" ");
+  const { projectId, pageScripts } = document.currentScript.dataset;
+  const scripts = pageScripts.split(" ").filter(Boolean);
+  for (const source of scripts) {
+    const preload = document.createElement("link");
+    preload.rel = "preload";
+    preload.as = "script";
+    preload.href = source;
+    preload.fetchPriority = "low";
+    document.head.append(preload);
+  }
   async function loadContent() {
     const signal = AbortSignal.timeout(2500);
     try {
-      const settings = await fetch("/firebase-settings.json",{signal});
-      const {projectId} = await settings.json();
       const response = await fetch("https://firestore.googleapis.com/v1/projects/" +
         encodeURIComponent(projectId) + "/databases/(default)/documents/publicContent/razom",{signal});
       if (!response.ok) return;

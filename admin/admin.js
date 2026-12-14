@@ -401,6 +401,42 @@ $("#reveal-password").addEventListener("click",()=>{
   $("#reveal-password").textContent = show ? "Hide" : "Show";
   $("#reveal-password").setAttribute("aria-label", (show ? "Hide" : "Show") + " password");
 });
+$("#export-content").addEventListener("click", async () => {
+  if (saving) return;
+  try {
+    const published = await api("/api/content");
+    const file = new Blob([JSON.stringify(published.content, null, 2)], {type:"application/json"});
+    const url = URL.createObjectURL(file);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "razom-content-" + new Date().toISOString().slice(0,10) + ".json";
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    status("Published content backup downloaded.");
+  } catch (error) { status(error.message, true); }
+});
+$("#restore-content").addEventListener("click", () => {
+  if (!saving) $("#backup-file").click();
+});
+$("#backup-file").addEventListener("change", async ({target}) => {
+  const file = target.files[0];
+  target.value = "";
+  if (!file || saving) return;
+  try {
+    if (file.size > 2000000) throw new Error("Choose a Razom content backup under 2 MB.");
+    const snapshot = JSON.parse(await file.text());
+    validateContent(snapshot);
+    if (!state || saving || (dirty && !window.confirm("Replace the unsaved changes with this backup?"))) return;
+    state.content = snapshot;
+    selected.clear();
+    lockExistingSlugs();
+    edited();
+    render();
+    status("Backup loaded as a draft. Review it, then save to publish the restored content.");
+  } catch {
+    status("Choose a valid Razom content backup. Your current content was kept.", true);
+  }
+});
 $("#publish").addEventListener("click",async ()=>{
   const snapshot = structuredClone(state.content);
   try { validateContent(snapshot); }

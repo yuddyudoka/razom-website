@@ -12,7 +12,7 @@ function renderServices(content) {
 
   const cards = content.services.map((service) => {
     const card = template.content.firstElementChild.cloneNode(true);
-    card.href = "service-detail.html?service=" + encodeURIComponent(service.id);
+    card.href = servicePageUrl(service.id);
     const image = card.querySelector(".service-photo");
     const title = card.querySelector(".service-title");
     title.id = "service-" + service.id;

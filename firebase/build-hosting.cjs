@@ -21,7 +21,10 @@ for (const entry of fs.readdirSync(root,{withFileTypes:true})) {
     const content = fs.readFileSync(source,"utf8").replace('article.hidden = false;',
       `if (post.video && /^https:\\/\\/ik\\.imagekit\\.io\\/[a-z0-9_-]+\\/razom\\//i.test(post.video)) {
     const video = document.createElement("video");
-    video.controls = true;
+    video.muted = true;
+    video.defaultMuted = true;
+    video.loop = true;
+    video.autoplay = !matchMedia("(prefers-reduced-motion: reduce)").matches;
     video.preload = "metadata";
     video.playsInline = true;
     video.src = post.video;
@@ -46,7 +49,7 @@ for (const entry of fs.readdirSync(root,{withFileTypes:true})) {
   fs.writeFileSync(path.join(output,entry.name),html.replace(scriptTag,"").replace("</head>",
     coreScripts.map(script => '  <script src="' + script + '" defer></script>\n').join("") +
     '  <script src="cloud-content.js" defer></script>\n' +
-    '  <script src="cloud-public.js" data-page-scripts="' + contentScripts.join(" ") + '" defer></script>\n</head>'));
+    '  <script src="cloud-public.js" data-project-id="' + projectId + '" data-page-scripts="' + contentScripts.join(" ") + '" defer></script>\n</head>'));
 }
 if (cloudCms) {
   fs.appendFileSync(path.join(output,"blog.css"),"\n.blog-article-video { display:block; width:100%; max-height:65vh; background:#28182d; border-radius:12px; margin-bottom:24px; }\n");

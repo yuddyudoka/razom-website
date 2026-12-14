@@ -13,9 +13,8 @@ function renderDetailFacts(selector, facts) {
 
 function renderServiceDetail(service, detail) {
   const image = document.querySelector(".service-detail-photo");
-  const route = requestedService === "personal-care" ? "/personal-care.html"
-    : "/service-detail.html?service=" + encodeURIComponent(requestedService);
-  detailMetadata(service.title, service.summary, route, {
+  const route = servicePageUrl(requestedService);
+  detailMetadata(service.title + " in Georgia", service.summary, route, {
     "@type": "Service",
     name: service.title,
     description: service.summary,
@@ -71,7 +70,7 @@ function renderServiceDetail(service, detail) {
   document.querySelector("[data-service-detail]").hidden = false;
 }
 
-const requestedService = new URLSearchParams(location.search).get("service") || document.body.dataset.defaultService;
+const requestedService = new URLSearchParams(location.search).get("service") || document.body.dataset.defaultService || location.pathname.match(/^\/services\/([a-z0-9-]+)\/?$/)?.[1];
 const serviceDetail = Object.hasOwn(serviceDetailContent, requestedService) ? serviceDetailContent[requestedService] : null;
 const catalogService = razomContent.services.items.find((service) => service.id === requestedService && (service.listed || service.id === "personal-care"));
 const selectedService = catalogService || (serviceDetail?.image ? serviceDetail : null);

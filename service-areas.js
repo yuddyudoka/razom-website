@@ -1,23 +1,23 @@
 const serviceAreaCards = [...document.querySelectorAll(".county-card")];
 const showMoreAreas = document.querySelector("[data-show-more-areas]");
 const mobileServiceAreas = matchMedia("(max-width: 767px)");
-const initialAreaCount = 3;
-let showAllAreas = false;
+let step = 0;
+
+function visibleAreaCount() {
+  return (mobileServiceAreas.matches ? [3, 14] : [12])[step] ?? serviceAreaCards.length;
+}
 
 function renderServiceAreas() {
-  const collapsed = mobileServiceAreas.matches && !showAllAreas && serviceAreaCards.length > initialAreaCount;
-  serviceAreaCards.forEach((card, index) => {
-    card.hidden = collapsed && index >= initialAreaCount;
-  });
-  showMoreAreas.parentElement.hidden = !collapsed;
+  const visible = visibleAreaCount();
+  serviceAreaCards.forEach((card, index) => { card.hidden = index >= visible; });
+  showMoreAreas.parentElement.hidden = visible >= serviceAreaCards.length;
 }
 
 showMoreAreas.addEventListener("click", () => {
-  showAllAreas = true;
+  const firstNewCard = serviceAreaCards[visibleAreaCount()];
+  step++;
   renderServiceAreas();
-  const firstNewCard = serviceAreaCards[initialAreaCount];
-  firstNewCard.tabIndex = -1;
-  firstNewCard.focus();
+  firstNewCard?.querySelector("h2 a").focus();
 });
 
 mobileServiceAreas.addEventListener("change", renderServiceAreas);

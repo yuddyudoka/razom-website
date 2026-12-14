@@ -1,4 +1,16 @@
-.careers-banner { --page-banner-position: center 29%; }
+.careers-banner { --page-banner-position: center top; }
+@media (max-width: 767px) {
+  .careers-banner { position: relative; height: min(50vh, 86vw); }
+  .careers-banner::before {
+    content: "";
+    position: absolute;
+    inset: -12px;
+    background: url("assets/web/careers-banner.png.mobile.webp") center top / auto 100% no-repeat;
+    filter: blur(14px);
+  }
+  .careers-banner picture { position: relative; transform: translateY(56px); }
+  .careers-banner img { mask-image: linear-gradient(transparent, #000 24px); }
+}
 .careers-positions {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 2.1fr);

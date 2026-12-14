@@ -4,7 +4,7 @@ const razomContent = {
     "label": "~Services Area",
     "heading": "Home Care Services Across Georgia",
     "homeLabel": "~Service Areas",
-    "homeHeading": "Our Compassionate Home Care Closer to You",
+    "homeHeading": "In-Home Care in Riverdale, Georgia",
     "mapImage": "assets/revised-service-map.png",
     "buttonLabel": "View All Service Areas",
     "items": [
@@ -28,7 +28,45 @@ const razomContent = {
         "inContact": true,
         "showPin": true,
         "x": 47,
-        "y": 53
+        "y": 53,
+        "detail": {
+          "heading": "Home Care in Clayton County, Georgia",
+          "introduction": "Compassionate support for adults and families in Clayton County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in Clayton County\r",
+          "overview": [
+            "For people in Clayton County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in Riverdale, Jonesboro and Forest Park can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In Clayton County, the discussion may be especially useful for neighbors of Razom’s Riverdale office and families throughout the county seeking a local conversation about care. During the initial call, clarify service interest, client address, care authorization and how relatives should be kept informed. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: a Riverdale family exploring personal assistance and discussing an existing care plan. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in Clayton County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in Clayton County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in Clayton County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in Clayton County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       },
       {
         "id": "dekalb",
@@ -39,7 +77,45 @@ const razomContent = {
         "inContact": true,
         "showPin": true,
         "x": 56,
-        "y": 34
+        "y": 34,
+        "detail": {
+          "heading": "Home Care in DeKalb County, Georgia",
+          "introduction": "Compassionate support for adults and families in DeKalb County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in DeKalb County\r",
+          "overview": [
+            "For people in DeKalb County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in Decatur, Tucker and Stonecrest can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In DeKalb County, the discussion may be especially useful for families with varied household arrangements, from apartment living to single family homes. During the initial call, clarify access instructions, household preferences and clear coordination with family or existing providers. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: a Decatur resident seeking medication reminders as part of a prescribed routine. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in DeKalb County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in DeKalb County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in DeKalb County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in DeKalb County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       },
       {
         "id": "douglas",
@@ -50,7 +126,45 @@ const razomContent = {
         "inContact": true,
         "showPin": true,
         "x": 23,
-        "y": 36
+        "y": 36,
+        "detail": {
+          "heading": "Home Care in Douglas County, Georgia",
+          "introduction": "Compassionate support for adults and families in Douglas County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in Douglas County\r",
+          "overview": [
+            "For people in Douglas County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in Douglasville and Lithia Springs can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In Douglas County, the discussion may be especially useful for residents seeking practical support while continuing everyday life in familiar surroundings. During the initial call, clarify home access, transportation requirements and realistic visit planning. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: a Douglasville household asking about companion care and help with light tasks. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in Douglas County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in Douglas County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in Douglas County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in Douglas County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       },
       {
         "id": "fayette",
@@ -61,7 +175,45 @@ const razomContent = {
         "inContact": true,
         "showPin": true,
         "x": 30,
-        "y": 56
+        "y": 56,
+        "detail": {
+          "heading": "Home Care in Fayette County, Georgia",
+          "introduction": "Compassionate support for adults and families in Fayette County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in Fayette County\r",
+          "overview": [
+            "For people in Fayette County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in Fayetteville, Peachtree City and Tyrone can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In Fayette County, the discussion may be especially useful for individuals who value routines, social connection and support with ordinary daily activities. During the initial call, clarify appointment destinations, daily schedules and the role of family members in care coordination. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: a Peachtree City adult arranging an escort to an upcoming outpatient appointment. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in Fayette County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in Fayette County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in Fayette County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in Fayette County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       },
       {
         "id": "fulton",
@@ -72,7 +224,45 @@ const razomContent = {
         "inContact": true,
         "showPin": true,
         "x": 35,
-        "y": 26
+        "y": 26,
+        "detail": {
+          "heading": "Home Care in Fulton County, Georgia",
+          "introduction": "Compassionate support for adults and families in Fulton County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in Fulton County\r",
+          "overview": [
+            "For people in Fulton County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in Atlanta, Sandy Springs and Roswell can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In Fulton County, the discussion may be especially useful for residents across a wide range of urban and suburban home settings. During the initial call, clarify travel time, apartment or building access, appointment locations and confirmed caregiver availability. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: an Atlanta adult needing accompanied attendance at a scheduled medical visit. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in Fulton County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in Fulton County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in Fulton County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in Fulton County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       },
       {
         "id": "cobb",
@@ -83,7 +273,45 @@ const razomContent = {
         "inContact": true,
         "showPin": true,
         "x": 49,
-        "y": 14
+        "y": 14,
+        "detail": {
+          "heading": "Home Care in Cobb County, Georgia",
+          "introduction": "Compassionate support for adults and families in Cobb County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in Cobb County\r",
+          "overview": [
+            "For people in Cobb County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in Marietta, Smyrna and Kennesaw can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In Cobb County, the discussion may be especially useful for busy households seeking reliable at home assistance while family members juggle jobs and other commitments. During the initial call, clarify weekday and weekend preferences, household accessibility and which daily tasks matter most. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: a Marietta family looking for help with meals and companionship while relatives are at work. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in Cobb County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in Cobb County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in Cobb County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in Cobb County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       },
       {
         "id": "gwinnett",
@@ -94,7 +322,45 @@ const razomContent = {
         "inContact": true,
         "showPin": true,
         "x": 73,
-        "y": 23
+        "y": 23,
+        "detail": {
+          "heading": "Home Care in Gwinnett County, Georgia",
+          "introduction": "Compassionate support for adults and families in Gwinnett County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in Gwinnett County\r",
+          "overview": [
+            "For people in Gwinnett County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in Lawrenceville, Duluth and Norcross can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In Gwinnett County, the discussion may be especially useful for multigenerational households and adults seeking individualized support at home. During the initial call, clarify preferred communication with family, home language preferences where feasible and the actual care plan. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: a Lawrenceville household deciding which daily living tasks require caregiver help. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in Gwinnett County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in Gwinnett County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in Gwinnett County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in Gwinnett County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       },
       {
         "id": "henry",
@@ -105,7 +371,45 @@ const razomContent = {
         "inContact": true,
         "showPin": true,
         "x": 66,
-        "y": 58
+        "y": 58,
+        "detail": {
+          "heading": "Home Care in Henry County, Georgia",
+          "introduction": "Compassionate support for adults and families in Henry County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in Henry County\r",
+          "overview": [
+            "For people in Henry County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in McDonough, Stockbridge and Hampton can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In Henry County, the discussion may be especially useful for working families and adults who want dependable help with everyday routines. During the initial call, clarify care schedules, household responsibilities and who is authorized to discuss care arrangements. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: a Stockbridge adult who wants reminders and help keeping a consistent daily routine. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in Henry County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in Henry County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in Henry County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in Henry County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       },
       {
         "id": "newton",
@@ -116,7 +420,45 @@ const razomContent = {
         "inContact": true,
         "showPin": true,
         "x": 82,
-        "y": 47
+        "y": 47,
+        "detail": {
+          "heading": "Home Care in Newton County, Georgia",
+          "introduction": "Compassionate support for adults and families in Newton County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in Newton County\r",
+          "overview": [
+            "For people in Newton County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in Covington and Oxford can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In Newton County, the discussion may be especially useful for families arranging support that helps residents remain connected to their own homes. During the initial call, clarify the regular household schedule, mobility needs and appointment support requirements. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: a Covington household seeking help with light housekeeping and occasional accompaniment. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in Newton County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in Newton County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in Newton County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in Newton County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       },
       {
         "id": "spalding",
@@ -127,172 +469,780 @@ const razomContent = {
         "inContact": true,
         "showPin": true,
         "x": 47,
-        "y": 76
+        "y": 76,
+        "detail": {
+          "heading": "Home Care in Spalding County, Georgia",
+          "introduction": "Compassionate support for adults and families in Spalding County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in Spalding County\r",
+          "overview": [
+            "For people in Spalding County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in Griffin and nearby communities can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In Spalding County, the discussion may be especially useful for residents wanting companionship, assistance with everyday tasks or support after illness. During the initial call, clarify the intensity of assistance needed, coverage verification and availability after intake. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: a Griffin family comparing support with dressing, light housekeeping and companionship. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in Spalding County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in Spalding County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in Spalding County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in Spalding County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       },
       {
         "id": "bartow",
         "name": "Bartow County",
         "cardTitle": "Bartow County, Georgia",
         "summary": "",
-        "inDirectory": false,
+        "inDirectory": true,
         "showPin": false,
         "x": 50,
         "y": 50,
-        "inContact": true
+        "inContact": true,
+        "detail": {
+          "heading": "Home Care in Bartow County, Georgia",
+          "introduction": "Compassionate support for adults and families in Bartow County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in Bartow County\r",
+          "overview": [
+            "For people in Bartow County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in Cartersville and Adairsville can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In Bartow County, the discussion may be especially useful for families who want dependable care arrangements across larger towns and surrounding residential communities. During the initial call, clarify caregiver arrival logistics, household routines and the level of support needed between family visits. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: a household in Cartersville arranging regular companionship while relatives coordinate from another town. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in Bartow County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in Bartow County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in Bartow County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in Bartow County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       },
       {
         "id": "chattahoochee",
         "name": "Chattahoochee County",
         "cardTitle": "Chattahoochee County, Georgia",
         "summary": "",
-        "inDirectory": false,
+        "inDirectory": true,
         "showPin": false,
         "x": 50,
         "y": 50,
-        "inContact": true
+        "inContact": true,
+        "detail": {
+          "heading": "Home Care in Chattahoochee County, Georgia",
+          "introduction": "Compassionate support for adults and families in Chattahoochee County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in Chattahoochee County\r",
+          "overview": [
+            "For people in Chattahoochee County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in Cusseta and the surrounding county can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In Chattahoochee County, the discussion may be especially useful for households balancing travel distances with the desire for practical help at home. During the initial call, clarify the specific home address, travel feasibility and a realistic schedule before making plans. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: a family near Cusseta checking whether visits can fit around an existing care plan. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in Chattahoochee County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in Chattahoochee County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in Chattahoochee County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in Chattahoochee County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       },
       {
         "id": "cherokee",
         "name": "Cherokee County",
         "cardTitle": "Cherokee County, Georgia",
         "summary": "",
-        "inDirectory": false,
+        "inDirectory": true,
         "showPin": false,
         "x": 50,
         "y": 50,
-        "inContact": true
+        "inContact": true,
+        "detail": {
+          "heading": "Home Care in Cherokee County, Georgia",
+          "introduction": "Compassionate support for adults and families in Cherokee County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in Cherokee County\r",
+          "overview": [
+            "For people in Cherokee County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in Canton and Woodstock can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In Cherokee County, the discussion may be especially useful for adults who want to preserve independence in established neighborhoods and communities. During the initial call, clarify mobility needs, home layout and the difference between social support and hands on personal assistance. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: a Woodstock adult with a disability discussing help with routine activities at home. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in Cherokee County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in Cherokee County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in Cherokee County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in Cherokee County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       },
       {
         "id": "coweta",
         "name": "Coweta County",
         "cardTitle": "Coweta County, Georgia",
         "summary": "",
-        "inDirectory": false,
+        "inDirectory": true,
         "showPin": false,
         "x": 50,
         "y": 50,
-        "inContact": true
+        "inContact": true,
+        "detail": {
+          "heading": "Home Care in Coweta County, Georgia",
+          "introduction": "Compassionate support for adults and families in Coweta County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in Coweta County\r",
+          "overview": [
+            "For people in Coweta County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in Newnan and Senoia can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In Coweta County, the discussion may be especially useful for individuals who prefer familiar daily routines and support without giving up their home environment. During the initial call, clarify travel between communities, preferred visit times and any existing provider responsibilities. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: a Newnan resident recovering after an injury who needs household help during an agreed recovery period. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in Coweta County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in Coweta County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in Coweta County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in Coweta County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       },
       {
         "id": "forsyth",
         "name": "Forsyth County",
         "cardTitle": "Forsyth County, Georgia",
         "summary": "",
-        "inDirectory": false,
+        "inDirectory": true,
         "showPin": false,
         "x": 50,
         "y": 50,
-        "inContact": true
+        "inContact": true,
+        "detail": {
+          "heading": "Home Care in Forsyth County, Georgia",
+          "introduction": "Compassionate support for adults and families in Forsyth County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in Forsyth County\r",
+          "overview": [
+            "For people in Forsyth County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in Cumming and nearby communities can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In Forsyth County, the discussion may be especially useful for families assessing care options as household responsibilities and support needs evolve. During the initial call, clarify the exact service address, care frequency and whether support is temporary or ongoing. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: a Cumming family seeking regular check ins and help preparing simple meals. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in Forsyth County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in Forsyth County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in Forsyth County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in Forsyth County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       },
       {
         "id": "hall",
         "name": "Hall County",
         "cardTitle": "Hall County, Georgia",
         "summary": "",
-        "inDirectory": false,
+        "inDirectory": true,
         "showPin": false,
         "x": 50,
         "y": 50,
-        "inContact": true
+        "inContact": true,
+        "detail": {
+          "heading": "Home Care in Hall County, Georgia",
+          "introduction": "Compassionate support for adults and families in Hall County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in Hall County\r",
+          "overview": [
+            "For people in Hall County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in Gainesville and Flowery Branch can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In Hall County, the discussion may be especially useful for households seeking support that fits both town living and surrounding residential areas. During the initial call, clarify the home location, appointment distance and whether tasks can be grouped into sensible visits. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: a Gainesville resident comparing companionship and senior care options. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in Hall County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in Hall County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in Hall County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in Hall County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       },
       {
         "id": "harris",
         "name": "Harris County",
         "cardTitle": "Harris County, Georgia",
         "summary": "",
-        "inDirectory": false,
+        "inDirectory": true,
         "showPin": false,
         "x": 50,
         "y": 50,
-        "inContact": true
+        "inContact": true,
+        "detail": {
+          "heading": "Home Care in Harris County, Georgia",
+          "introduction": "Compassionate support for adults and families in Harris County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in Harris County\r",
+          "overview": [
+            "For people in Harris County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in Hamilton and Pine Mountain can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In Harris County, the discussion may be especially useful for families managing care needs across smaller communities and more spread out homes. During the initial call, clarify precise service address, transportation requirements and scheduling feasibility. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: a Hamilton family asking whether a family member’s routine can be supported at home. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in Harris County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in Harris County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in Harris County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in Harris County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       },
       {
         "id": "marion",
         "name": "Marion County",
         "cardTitle": "Marion County, Georgia",
         "summary": "",
-        "inDirectory": false,
+        "inDirectory": true,
         "showPin": false,
         "x": 50,
         "y": 50,
-        "inContact": true
+        "inContact": true,
+        "detail": {
+          "heading": "Home Care in Marion County, Georgia",
+          "introduction": "Compassionate support for adults and families in Marion County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in Marion County\r",
+          "overview": [
+            "For people in Marion County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in Buena Vista and surrounding neighborhoods can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In Marion County, the discussion may be especially useful for households looking for practical guidance on care arrangements in a smaller county. During the initial call, clarify travel arrangements, current approved plan and realistic service start requirements. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: a Buena Vista family considering companionship alongside support already provided by relatives. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in Marion County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in Marion County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in Marion County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in Marion County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       },
       {
         "id": "muscogee",
         "name": "Muscogee County",
         "cardTitle": "Muscogee County, Georgia",
         "summary": "",
-        "inDirectory": false,
+        "inDirectory": true,
         "showPin": false,
         "x": 50,
         "y": 50,
-        "inContact": true
+        "inContact": true,
+        "detail": {
+          "heading": "Home Care in Muscogee County, Georgia",
+          "introduction": "Compassionate support for adults and families in Muscogee County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in Muscogee County\r",
+          "overview": [
+            "For people in Muscogee County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in Columbus and nearby residential communities can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In Muscogee County, the discussion may be especially useful for adults recovering at home, seniors and people with disabilities who need tailored daily assistance. During the initial call, clarify which assistance is nonmedical, what clinicians remain responsible for and the home address. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: a Columbus client preparing for discharge and asking about everyday nonclinical help at home. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in Muscogee County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in Muscogee County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in Muscogee County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in Muscogee County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       },
       {
         "id": "paulding",
         "name": "Paulding County",
         "cardTitle": "Paulding County, Georgia",
         "summary": "",
-        "inDirectory": false,
+        "inDirectory": true,
         "showPin": false,
         "x": 50,
         "y": 50,
-        "inContact": true
+        "inContact": true,
+        "detail": {
+          "heading": "Home Care in Paulding County, Georgia",
+          "introduction": "Compassionate support for adults and families in Paulding County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in Paulding County\r",
+          "overview": [
+            "For people in Paulding County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in Dallas and Hiram can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In Paulding County, the discussion may be especially useful for households that want flexible discussions about routine support and family availability. During the initial call, clarify travel and shift feasibility, home safety details and care plan requirements. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: a Hiram family asking how part time companion care could complement informal family help. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in Paulding County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in Paulding County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in Paulding County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in Paulding County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       },
       {
         "id": "pike",
         "name": "Pike County",
         "cardTitle": "Pike County, Georgia",
         "summary": "",
-        "inDirectory": false,
+        "inDirectory": true,
         "showPin": false,
         "x": 50,
         "y": 50,
-        "inContact": true
+        "inContact": true,
+        "detail": {
+          "heading": "Home Care in Pike County, Georgia",
+          "introduction": "Compassionate support for adults and families in Pike County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in Pike County\r",
+          "overview": [
+            "For people in Pike County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in Zebulon and Williamson can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In Pike County, the discussion may be especially useful for residents balancing familiar rural routines with the need for dependable outside support. During the initial call, clarify exact address, caregiver travel feasibility and the most important activities of daily living. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: a Zebulon adult seeking help with meal preparation and ordinary household routines. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in Pike County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in Pike County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in Pike County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in Pike County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       },
       {
         "id": "rockdale",
         "name": "Rockdale County",
         "cardTitle": "Rockdale County, Georgia",
         "summary": "",
-        "inDirectory": false,
+        "inDirectory": true,
         "showPin": false,
         "x": 50,
         "y": 50,
-        "inContact": true
+        "inContact": true,
+        "detail": {
+          "heading": "Home Care in Rockdale County, Georgia",
+          "introduction": "Compassionate support for adults and families in Rockdale County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in Rockdale County\r",
+          "overview": [
+            "For people in Rockdale County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in Conyers and surrounding neighborhoods can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In Rockdale County, the discussion may be especially useful for families looking for home care information and a straightforward path to an initial conversation. During the initial call, clarify home access, service boundaries and whether escorted appointments are required. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: a Conyers client exploring care after an injury and asking about short term assistance. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in Rockdale County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in Rockdale County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in Rockdale County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in Rockdale County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       },
       {
         "id": "troup",
         "name": "Troup County",
         "cardTitle": "Troup County, Georgia",
         "summary": "",
-        "inDirectory": false,
+        "inDirectory": true,
         "showPin": false,
         "x": 50,
         "y": 50,
-        "inContact": true
+        "inContact": true,
+        "detail": {
+          "heading": "Home Care in Troup County, Georgia",
+          "introduction": "Compassionate support for adults and families in Troup County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in Troup County\r",
+          "overview": [
+            "For people in Troup County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in LaGrange and Hogansville can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In Troup County, the discussion may be especially useful for families planning practical assistance across town and smaller surrounding areas. During the initial call, clarify travel requirements, the care schedule and coordination with existing family responsibilities. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: a LaGrange adult asking how an appointment escort would be arranged. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in Troup County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in Troup County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in Troup County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in Troup County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       },
       {
         "id": "walton",
         "name": "Walton County",
         "cardTitle": "Walton County, Georgia",
         "summary": "",
-        "inDirectory": false,
+        "inDirectory": true,
         "showPin": false,
         "x": 50,
         "y": 50,
-        "inContact": true
+        "inContact": true,
+        "detail": {
+          "heading": "Home Care in Walton County, Georgia",
+          "introduction": "Compassionate support for adults and families in Walton County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in Walton County\r",
+          "overview": [
+            "For people in Walton County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in Monroe and Loganville can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In Walton County, the discussion may be especially useful for individuals who want to maintain familiar routines while obtaining additional day to day help. During the initial call, clarify the service address, preferences and whether the requested task is within nonmedical care. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: a Monroe household seeking regular social contact and support with meals. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in Walton County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in Walton County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in Walton County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in Walton County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       },
       {
         "id": "white",
         "name": "White County",
         "cardTitle": "White County, Georgia",
         "summary": "",
-        "inDirectory": false,
+        "inDirectory": true,
         "showPin": false,
         "x": 50,
         "y": 50,
-        "inContact": true
+        "inContact": true,
+        "detail": {
+          "heading": "Home Care in White County, Georgia",
+          "introduction": "Compassionate support for adults and families in White County, with care arrangements shaped around individual needs and available services.",
+          "overviewHeading": "Local home care in White County\r",
+          "overview": [
+            "For people in White County, receiving support at home can mean keeping familiar routines while getting help with selected daily activities. Razom Healthcare is a family owned Georgia provider based in Riverdale. Families in Cleveland and Helen can contact Razom to discuss the type of assistance they need and confirm whether their specific address and requested schedule can be served."
+          ],
+          "contextHeading": "Why a local care conversation matters",
+          "context": "The starting point is understanding the individual rather than choosing a service from a list. In White County, the discussion may be especially useful for families considering care in smaller communities and homes with varying travel access. During the initial call, clarify travel feasibility, local appointment destinations and the preferred pattern of visits. The goal is a practical care arrangement that respects preferences and can be confirmed through the intake process.",
+          "servicesHeading": "Care options to discuss",
+          "services": [
+            "Companion Care: conversation, shared interests and support with comfortable home routines.",
+            "Live In Home Care: a discussion about more sustained support across daily routines, subject to staffing and a confirmed plan.",
+            "Light Housekeeping: help with ordinary household tasks associated with the person’s living space.",
+            "Medication Management: nonclinical reminders aligned with an existing prescribed schedule, not medication changes.",
+            "Senior Care: assistance with daily activities and personal routines for older adults.",
+            "Escort to Medical Appointments: accompaniment to scheduled appointments when agreed and operationally feasible."
+          ],
+          "audience": "Example enquiry: a Cleveland household exploring practical assistance while relatives live farther away. Razom can discuss appropriate support for seniors, adults with disabilities and people needing help during recovery, without assuming every service is suitable or authorized for every individual.",
+          "stepsHeading": "Getting started in White County\r",
+          "steps": [
+            "Request a free consultation by phone or online. Share your county, city or ZIP code, the type of support sought and preferred contact information.",
+            "Discuss care needs, existing care plans and relevant funding. A separate paid nurse assessment may be needed for private clients; the initial consultation is free.",
+            "Confirm the service address, authorized tasks, intake requirements and operational availability before care begins."
+          ],
+          "faq": [
+            {
+              "question": "Does Razom cover every address in White County?",
+              "answer": "Please confirm the exact home address and requested service with Razom before relying on availability."
+            },
+            {
+              "question": "How do I find out if my payment option applies?",
+              "answer": "Ask during your free consultation. Medicaid waiver approval, long term care insurance benefits and self pay arrangements depend on the client, plan and service."
+            }
+          ],
+          "metaTitle": "Home Care in White County, GA | Razom Healthcare",
+          "metaDescription": "Explore personalized home care options in White County, Georgia. Ask Razom Healthcare about services, coverage and a free consultation."
+        }
       }
     ]
   },
@@ -346,7 +1296,7 @@ const razomContent = {
         "items": [
           {
             "question": "How quickly can care begin?",
-            "answer": "In most cases, Razom Healthcare can complete the in-home assessment and begin care within 24 to 48 hours of your first call. For urgent post-discharge situations, call us directly at [+1 (770) 329-4102](tel:+17703294102) — we prioritise fast placement."
+            "answer": "Care can begin once the required intake steps are complete and Razom confirms the care plan and caregiver availability. If you are planning for a hospital discharge or have a preferred start date, call [+1 (770) 329-4102](tel:+17703294102) to discuss what can be arranged."
           },
           {
             "question": "What happens during the first visit?",
@@ -829,7 +1779,7 @@ const razomContent = {
   },
   "site": {
     "heroTitle": "Compassionate In-Home Care in Georgia",
-    "heroCopy": "At Razom Healthcare, we provide compassionate, personalized home care services that help seniors and individuals who need additional support live safely, comfortably,",
+    "heroCopy": "Razom Healthcare provides in-home care in Riverdale, Georgia, and across 25 Georgia counties, helping older adults and people who need daily support live safely and comfortably at home.",
     "finalTitle": "Your Loved Ones Deserve Care That Feels Like Family",
     "finalCopy": "Take the first step toward personalized care, comfort, and peace of mind.",
     "footerTagline": "Compassionate home care across Georgia, supporting independence, dignity, comfort, and well-being."

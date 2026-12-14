@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <filter id="deep-purple" color-interpolation-filters="sRGB">
+    <feColorMatrix type="matrix" values="
+      0 0 0 0 .26
+      0 0 0 0 .08
+      0 0 0 0 .36
+      -1 -4 -1 0 6" />
+    <feComposite in2="SourceAlpha" operator="in" />
+  </filter>
+</svg>

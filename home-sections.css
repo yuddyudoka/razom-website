@@ -369,6 +369,7 @@
 }
 .testimonial-controls button:disabled { background: #ddd; color: #525252; cursor: default; }
 .testimonial-track {
+  scrollbar-width: none;
   grid-area: cards;
   display: grid;
   grid-auto-flow: column;
@@ -380,6 +381,7 @@
   overflow-x: auto;
   scroll-snap-type: x mandatory;
 }
+.testimonial-track::-webkit-scrollbar { display: none; }
 .testimonial-track li { scroll-snap-align: start; }
 .testimonial-card {
   display: flex;
@@ -646,4 +648,20 @@
 
 @media (max-width: 850px) and (max-height: 500px) {
   .coverage-counties { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; padding-block: 12px; }
+}
+
+.coverage-map img { filter: url("/assets/service-map-color.svg#deep-purple"); }
+.coverage-counties li::before {
+  background: #f3dbff;
+  border-color: #4c1964;
+  box-shadow: 0 0 0 2px #f8f0ff;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .coverage-counties li::before { animation: county-radar 2.8s ease-out infinite; }
+  .coverage-counties li:nth-child(3n + 2)::before { animation-delay: .5s; }
+  .coverage-counties li:nth-child(3n)::before { animation-delay: 1s; }
+}
+@keyframes county-radar {
+  0%, 15% { box-shadow: 0 0 0 2px #faf1ff, 0 0 0 3px #7b3e9e; }
+  80%, 100% { box-shadow: 0 0 0 2px #faf1ff, 0 0 0 11px transparent; }
 }

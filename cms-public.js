@@ -42,7 +42,7 @@
     footer.replaceChildren(...publicServices.map(service => {
       const item = create("li");
       const link = create("a", service.title);
-      link.href = "service-detail.html?service=" + encodeURIComponent(service.id);
+      link.href = servicePageUrl(service.id);
       item.append(link);
       return item;
     }), allServices);
@@ -53,10 +53,16 @@
     copy(".information-heading .home-section-label", content.areas.label);
     copy(".information-heading h1", content.areas.heading);
     const template = document.querySelector("#county-card-template");
-    areaList.replaceChildren(...content.areas.items.filter(area => area.inDirectory).map(area => {
+    const builtLinks = [...areaList.querySelectorAll("a")].map(link => link.getAttribute("href"));
+    areaList.replaceChildren(...content.areas.items.filter(area => area.inDirectory && area.id !== "riverdale").map(area => {
       const card = template.content.firstElementChild.cloneNode(true);
-      card.querySelector("h2").textContent = area.cardTitle || area.name;
+      const link = card.querySelector("h2 a");
+      link.textContent = area.cardTitle || area.name;
+      const url = "/service-areas/" + encodeURIComponent(area.id) + "/";
+      if (builtLinks.includes(url)) link.href = url;
+      else link.replaceWith(document.createTextNode(link.textContent));
       card.querySelector("p").textContent = area.summary;
+      card.querySelector("p").hidden = !area.summary;
       return card;
     }));
   }

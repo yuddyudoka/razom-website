@@ -1,69 +1,62 @@
 (() => {
   const video = document.querySelector(".hero-photo");
-  const intro = document.querySelector(".hero-intro");
   const root = document.documentElement;
   const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
-  const showIntro = root.classList.contains("has-hero-intro");
-  const counter = intro.querySelector(".hero-intro-percent");
-  let animation, timeout, cleanup;
-  let startedAt, finishAt;
-  let progress = 0;
-  let finishFrom = 0;
+  const mobile = matchMedia("(max-width: 767px)");
+  const introDuration = 2500;
 
-  function dismiss() {
-    clearTimeout(timeout);
-    clearTimeout(cleanup);
-    cancelAnimationFrame(animation);
-    root.classList.remove("has-hero-intro");
-    intro.remove();
-  }
-
-  function ready() {
-    if (!showIntro || finishAt !== undefined || !intro.isConnected) return;
-    clearTimeout(timeout);
-    finishAt = performance.now();
-    finishFrom = progress;
-  }
-
-  function count(now) {
-    if (!root.classList.contains("has-hero-intro")) return;
-    startedAt ??= now;
-    const finishing = finishAt !== undefined;
-    const elapsed = finishing ? (now - finishAt) / 360 : (now - startedAt) / 1300;
-    const fraction = Math.max(0, Math.min(elapsed, 1));
-    const eased = 1 - (1 - fraction) ** 3;
-    const from = finishing ? finishFrom : 0;
-    progress = Math.floor(from + ((finishing ? 100 : 88) - from) * eased);
-    counter.textContent = progress + "%";
-
-    if (finishing && fraction === 1) {
-      intro.addEventListener("animationend", dismiss, { once: true });
-      cleanup = setTimeout(dismiss, 850);
-      setTimeout(() => intro.classList.add("is-leaving"), 110);
-      return;
-    }
-    animation = requestAnimationFrame(count);
-  }
-
-  if (showIntro) {
-    animation = requestAnimationFrame(count);
-    timeout = setTimeout(ready, 2000);
+  if (root.classList.contains("has-hero-intro")) {
+    const template = document.querySelector("#hero-intro-template");
+    const intro = template.content.firstElementChild.cloneNode(true);
+    template.replaceWith(intro);
+    const counter = intro.querySelector(".hero-intro-percent");
+    const start = performance.now();
+    let frame;
+    const dismiss = () => {
+      cancelAnimationFrame(frame);
+      root.classList.remove("has-hero-intro");
+      intro.remove();
+    };
+    const count = (now) => {
+      if (!intro.isConnected) return;
+      const fraction = Math.min((now - start) / introDuration, 1);
+      counter.textContent = Math.floor(fraction * 100) + "%";
+      if (fraction < 1) {
+        frame = requestAnimationFrame(count);
+      } else {
+        intro.addEventListener("animationend", dismiss, { once: true });
+        setTimeout(dismiss, 750);
+        intro.classList.add("is-leaving");
+      }
+    };
+    frame = requestAnimationFrame(count);
     reducedMotion.addEventListener("change", dismiss, { once: true });
-    window.addEventListener("keydown", (event) => {
-      if (root.classList.contains("has-hero-intro") && (event.key === "Tab" || event.key === "Escape")) dismiss();
+    document.addEventListener("visibilitychange", () => { if (document.hidden) dismiss(); });
+    window.addEventListener("keydown", ({ key }) => {
+      if (key === "Tab" || key === "Escape") dismiss();
     });
   }
 
-  video.addEventListener("playing", () => {
-    video.classList.add("has-frame");
-    if (!showIntro) return;
-    if ("requestVideoFrameCallback" in video) video.requestVideoFrameCallback(ready);
-    else ready();
-  }, { once: true });
-  video.addEventListener("error", () => { video.classList.remove("has-frame"); ready(); });
-  if (reducedMotion.matches || document.hidden) return;
+  function syncVideo() {
+    if (reducedMotion.matches || document.hidden) {
+      video.pause();
+      return;
+    }
+    video.muted = true;
+    const source = mobile.matches ? video.dataset.mobileVideo : video.dataset.backgroundVideo;
+    if (video.getAttribute("src") !== source) {
+      video.classList.remove("has-frame");
+      video.src = source;
+    }
+    if (video.paused) video.play().catch(() => {});
+  }
 
-  video.muted = true;
-  video.src = matchMedia("(max-width: 767px)").matches ? video.dataset.mobileVideo : video.dataset.backgroundVideo;
-  video.play().catch(ready);
+  video.addEventListener("playing", () => video.classList.add("has-frame"));
+  video.addEventListener("error", () => video.classList.remove("has-frame"));
+  document.addEventListener("visibilitychange", syncVideo);
+  window.addEventListener("pageshow", syncVideo);
+  window.addEventListener("focus", syncVideo);
+  reducedMotion.addEventListener("change", syncVideo);
+  mobile.addEventListener("change", syncVideo);
+  syncVideo();
 })();

@@ -58,7 +58,8 @@ async function deploy() {
   const redirects = (hosting.redirects || []).map(({ source, destination, type }) => ({
     glob: source, location: destination, statusCode: type,
   }));
-  const version = await request(`${api}/${siteName}/versions`, 'POST', { config: { headers, redirects } });
+  const rewrites = (hosting.rewrites || []).map(({ source, destination }) => ({ glob: source, path: destination }));
+  const version = await request(`${api}/${siteName}/versions`, 'POST', { config: { headers, redirects, rewrites } });
   const versionUrl = `${api}/${version.name}`;
   const { uploadRequiredHashes = [], uploadUrl } = await request(`${versionUrl}:populateFiles`, 'POST', { files });
   const expectedUploadUrl = `https://upload-firebasehosting.googleapis.com/upload/${version.name}/files`;
