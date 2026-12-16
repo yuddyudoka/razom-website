@@ -1,6 +1,6 @@
 function normalizePublishedContent(content) {
   // Replace the previously bundled headline in older snapshots without overriding edited copy.
-  if (content.site?.heroTitle === "Helping Your Loved Ones Live Better") {
+  if (["Helping Your Loved Ones Live Better", "Compassionate In-Home Care in Georgia"].includes(content.site?.heroTitle)) {
     content.site.heroTitle = razomContent.site.heroTitle;
   }
   // Correct legacy stock copy while keeping answers edited by CMS users.

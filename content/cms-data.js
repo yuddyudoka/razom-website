@@ -1778,7 +1778,7 @@ const razomContent = {
     ]
   },
   "site": {
-    "heroTitle": "Compassionate In-Home Care in Georgia",
+    "heroTitle": "Compassionate In-Home Care in Riverdale, GA",
     "heroCopy": "Razom Healthcare provides in-home care in Riverdale, Georgia, and across 25 Georgia counties, helping older adults and people who need daily support live safely and comfortably at home.",
     "finalTitle": "Your Loved Ones Deserve Care That Feels Like Family",
     "finalCopy": "Take the first step toward personalized care, comfort, and peace of mind.",

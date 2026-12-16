@@ -35,7 +35,7 @@
     <div class="page-banner careers-banner">
       <picture>
         <source media="(max-width: 767px)" srcset="assets/web/careers-banner.png.mobile.webp">
-        <img src="assets/web/careers-banner.png.webp" alt="Three caregivers talking in a sunlit living room" width="1774" height="887" fetchpriority="high">
+        <img src="assets/web/careers-banner.png.webp" data-original-src="assets/careers-banner.png" alt="Three caregivers talking in a sunlit living room" width="1774" height="887" fetchpriority="high" srcset="assets/web/careers-banner.png.mobile.webp 960w, assets/web/careers-banner.png.webp 1774w" sizes="100vw">
       </picture>
     </div>
     <div class="career-detail page-width" data-career-detail hidden>
@@ -98,7 +98,7 @@
     <div class="career-application-scroll">
       <p>Complete the form below to express your interest in working with Razom Healthcare.</p>
       <p class="career-application-note" id="application-note">Application preview. Online submissions are currently unavailable.</p>
-      <form class="career-application-form" aria-describedby="application-note">
+      <form class="career-application-form" method="post" aria-describedby="application-note">
         <div class="career-application-fields">
           <label>First Name <input name="firstName" autocomplete="given-name" required></label>
           <label>Last Name <input name="lastName" autocomplete="family-name" required></label>
@@ -122,15 +122,15 @@
           <label class="career-application-wide">Upload CV/Résumé
             <span class="career-application-upload">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18H6a4 4 0 1 1 .8-7.9 5.3 5.3 0 0 1 10.3-.8 4.4 4.4 0 0 1 .9 8.7h-1M12 21V12m-3 3 3-3 3 3"/></svg>
-              <input name="resume" type="file" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png" aria-describedby="resume-types">
-              <small id="resume-types">PDF, Word, JPG or PNG</small>
+              <input name="resume" type="file" accept=".pdf,.doc,.docx" aria-describedby="resume-types">
+              <small id="resume-types">PDF or Word up to 5 MB</small>
             </span>
           </label>
-          <label class="career-application-wide">Additional Information <textarea name="notes" rows="4" placeholder="Briefly describe relevant experience"></textarea></label>
           <label class="career-application-wide career-application-check"><input name="workAuthorization" type="checkbox" required> <span>I am legally authorized to work in the United States.</span></label>
           <label class="career-application-wide career-application-check"><input name="consent" type="checkbox" required> <span>I agree that Razom Healthcare may contact me regarding my application.</span></label>
         </div>
-        <button type="submit" class="button career-application-submit" disabled>Apply for this role</button>
+        <button type="submit" class="button career-application-submit">Apply for this role</button>
+        <p class="career-application-status" role="status" hidden></p>
       </form>
     </div>
   </dialog>

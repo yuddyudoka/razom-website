@@ -26,8 +26,13 @@ function renderServiceDetail(service, detail) {
   const photo = detail.image?.src ? detail.image : service.image;
   const mobileSource = image.previousElementSibling;
   const mobileImage = mobileServiceImages.get(photo.src);
-  if (mobileSource?.tagName === "SOURCE" && mobileImage) mobileSource.srcset = mobileImage;
-  image.src = siteImage(photo.src);
+  if (mobileSource?.tagName === "SOURCE") {
+    if (mobileImage) {
+      if (mobileSource.getAttribute("srcset") !== mobileImage) mobileSource.srcset = mobileImage;
+    } else mobileSource.removeAttribute("srcset");
+  }
+  const photoSrc = siteImage(photo.src);
+  if (image.getAttribute("src") !== photoSrc) image.src = photoSrc;
   image.alt = detail.imageAlt || photo.alt || service.image.alt;
   document.querySelector("#detail-definition").textContent = detail.definitionHeading || "What is " + service.title + " from Razom Healthcare?";
   document.querySelector("[data-definition]").textContent = detail.definition;
@@ -67,6 +72,7 @@ function renderServiceDetail(service, detail) {
     boundaries.append(document.createTextNode(detail.boundaries));
     boundaries.hidden = false;
   }
+  document.querySelector(".service-detail-body").hidden = false;
   document.querySelector("[data-service-detail]").hidden = false;
 }
 
@@ -79,5 +85,6 @@ if (selectedService && serviceDetail) {
   renderServiceDetail(selectedService, serviceDetail);
 } else {
   noindexUnavailableDetail();
+  document.querySelector("[data-service-detail]").hidden = true;
   document.querySelector("[data-service-unavailable]").hidden = false;
 }

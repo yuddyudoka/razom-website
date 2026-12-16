@@ -33,7 +33,7 @@ if (job) {
     pressedOutside = false;
   });
   application.querySelector(".career-application-close").addEventListener("click", () => application.close());
-  form.addEventListener("submit", (event) => event.preventDefault());
+  attachRazomSubmission(form, "career", form.querySelector(".career-application-status"));
   for (const button of document.querySelectorAll("[data-apply]")) {
     button.addEventListener("click", () => application.showModal());
   }

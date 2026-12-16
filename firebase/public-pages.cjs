@@ -31,10 +31,13 @@ function renderPublicPages(root, output, content) {
   };
   const shell = fs.readFileSync(path.join(root, "site-shell.js"), "utf8");
   const markup = vm.runInNewContext(shell.slice(shell.indexOf("const sharedMarkup"), shell.indexOf("function servicePageUrl")) + "\nsharedMarkup");
-  const fillSlots = html => html.replace(/<div data-site-part="([^"]+)"><\/div>/g, (_, key) =>
+  const fillSlots = html => html
+    .replace("</head>", '  <script>document.documentElement.classList.add("has-site-scripts");</script>\n</head>')
+    .replace(/<div data-site-part="([^"]+)"><\/div>/g, (_, key) =>
     '<div data-site-part="' + key + '" style="display:contents">' + markup[key] + '</div>');
   const listed = content.services.items.filter(item => item.listed && slug(item.id));
-  const serviceCard = service => '<a class="service-card" href="' + serviceUrl(service.id) + '"><span class="service-media"><img class="service-photo" src="' + escape(service.image.src) + '" alt="' + escape(service.image.alt) + '" loading="lazy"></span><span class="service-title">' + escape(service.title) + '</span><span class="service-summary">' + escape(service.summary) + '</span></a>';
+  const imageSources = vm.runInNewContext(shell.slice(shell.indexOf("const optimizedImageSources"), shell.indexOf("function restoreOriginalImage")) + "\noptimizedImageSources");
+  const serviceCard = service => '<a class="service-card" href="' + serviceUrl(service.id) + '"><span class="service-media"><img class="service-photo" src="' + escape(imageSources.get(service.image.src) || service.image.src) + '" data-original-src="' + escape(service.image.src) + '" alt="' + escape(service.image.alt) + '" loading="lazy"></span><span class="service-title">' + escape(service.title) + '</span><span class="service-summary">' + escape(service.summary) + '</span></a>';
 
   for (const file of ["index.html", "services.html"]) {
     const home = file === "index.html";
@@ -89,11 +92,22 @@ function renderPublicPages(root, output, content) {
   write("service-detail.html", serviceTemplate.replace("<head>", '<head>\n  <base href="/">'));
   for (const service of content.services.items.filter(item => (item.listed || item.id === "personal-care") && slug(item.id))) {
     const route = serviceUrl(service.id);
-    const staticCopy = "<h1>" + escape(service.title) + "</h1><p>" + escape(service.summary) + "</p>" +
-      "<p>" + escape(service.detail?.definition || "") + "</p>";
+    const photo = service.detail?.image?.src ? service.detail.image : service.image;
+    const optimizedPhoto = "assets/web/" + path.posix.basename(photo.src) + ".webp";
+    const mobilePhoto = optimizedPhoto.replace(/\.webp$/, ".mobile.webp");
+    const photoSrc = fs.existsSync(path.join(output, optimizedPhoto)) ? optimizedPhoto : photo.src;
+    const imageAlt = service.detail?.imageAlt || photo.alt || service.image.alt;
     const html = addMetadata(serviceTemplate.replace("<head>", '<head>\n  <base href="/">')
       .replace('<body data-page="service-detail">', '<body data-page="service-detail" data-default-service="' + service.id + '">')
-      .replace('<main>', '<main><noscript><div class="service-detail-intro page-width">' + staticCopy + '</div></noscript>'),
+      .replace('<div data-service-detail hidden>', '<div data-service-detail>')
+      .replace('<div class="service-detail-body page-width">', '<noscript><p class="page-width">' +
+        escape(service.detail?.definition || "") + '</p></noscript><div class="service-detail-body page-width" hidden>')
+      .replace('<h1></h1>', () => '<h1>' + escape(service.title) + '</h1>')
+      .replace('<p></p>', () => '<p>' + escape(service.summary) + '</p>')
+      .replace('<img class="service-detail-photo"', () => '<img class="service-detail-photo" src="' + escape(photoSrc) + '"')
+      .replace(/(<img class="service-detail-photo"[^>]*\balt=)""/, (_, prefix) => prefix + '"' + escape(imageAlt) + '"')
+      .replace('<source media="(max-width: 767px)">', () => fs.existsSync(path.join(output, mobilePhoto)) ?
+        '<source media="(max-width: 767px)" srcset="' + escape(mobilePhoto) + '">' : '<source media="(max-width: 767px)">'),
       service.title + " in Georgia | Razom Healthcare", service.summary, route);
     const schema = { "@context": "https://schema.org", "@type": "Service", name: service.title,
       url: origin + route, description: service.summary, provider: { "@id": origin + "/#organization" },

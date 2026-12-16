@@ -5,7 +5,7 @@ const { renderPublicPages, serviceUrl } = require("./public-pages.cjs");
 
 const siteOrigin = "https://razom-healthcare-llc.web.app";
 const mainPages = ["/", "/about.html", "/services.html", "/service-areas.html", "/careers.html",
-  "/blog.html", "/contact.html", "/faq.html", "/privacy-policy.html"];
+  "/blog.html", "/referrals.html", "/contact.html", "/faq.html", "/privacy-policy.html"];
 
 function writeSearchFiles(root, output) {
   const snapshot = fs.readFileSync(path.join(root, "content/cms-data.js"), "utf8");

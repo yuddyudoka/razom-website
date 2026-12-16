@@ -84,3 +84,30 @@
   .contact-consultation h2 { font-size: 1.5rem; }
   .contact-location { padding-block: 0 48px; }
 }
+
+.referral-intro { padding-block: clamp(38px, 6vw, 80px) clamp(32px, 5vw, 64px); }
+.referral-intro > p { max-width: 62ch; margin: 16px auto 0; }
+.referral-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.42fr); align-items: start; gap: clamp(40px, 6vw, 90px); padding-bottom: clamp(64px, 8vw, 112px); }
+.referral-layout h2 { color: var(--violet); }
+.referral-process h2 { margin: 0 0 18px; font-size: 1.875rem; font-weight: 500; }
+.referral-process p, .referral-steps { max-width: 48ch; }
+.referral-process a { color: var(--violet); text-decoration: underline; text-underline-offset: .2em; }
+.referral-steps { padding-inline-start: 1.3em; margin-block: 24px; }
+.referral-steps li + li { margin-top: 16px; }
+.referral-layout .contact-consultation { padding: clamp(20px, 4vw, 48px); }
+.referral-layout .contact-form { --application-field-inset: 16px; gap: 26px; margin-top: 28px; }
+.referral-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; min-width: 0; margin: 0; padding: 0; border: 0; }
+.referral-fields legend { color: var(--violet); font-weight: 500; margin-bottom: 14px; }
+.referral-fields .career-picker-menu { padding-inline: 8px; }
+.form-challenge { grid-column: 1 / -1; }
+.form-challenge:empty { display: none; }
+.contact-form-status a, .callback-status a, .career-application-status a { text-decoration: underline; }
+@media (min-width: 901px) and (min-height: 620px) {
+  .referral-process { position: sticky; top: calc(var(--header-height, 86px) + 32px); }
+}
+@media (max-width: 900px) {
+  .referral-layout { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 580px) {
+  .referral-fields { grid-template-columns: minmax(0, 1fr); }
+}

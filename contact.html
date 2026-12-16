@@ -34,7 +34,7 @@
   <div data-site-part="header"></div>
   <main>
     <div class="page-banner contact-banner">
-      <img src="assets/contact-banner.jpg" alt="" fetchpriority="high" width="1774" height="887">
+      <img src="assets/web/contact-banner.jpg.webp" data-original-src="assets/contact-banner.jpg" alt="" fetchpriority="high" width="1774" height="887" srcset="assets/web/contact-banner.jpg.mobile.webp 960w, assets/web/contact-banner.jpg.webp 1774w" sizes="100vw">
     </div>
     <div class="contact-columns page-width">
       <section class="contact-details" aria-labelledby="contact-title">
@@ -62,7 +62,7 @@
         <h2 id="consultation-title">Request a Free Consultation</h2>
         <p>Tell us how to reach you. Fields marked * are required.</p>
         <p class="emergency-notice" id="consultation-emergency">This website is not monitored for emergencies. For a medical emergency, <a href="tel:911">call 911</a>.</p>
-        <form class="contact-form" aria-labelledby="consultation-title" aria-describedby="consultation-emergency">
+        <form class="contact-form" method="post" aria-labelledby="consultation-title" aria-describedby="consultation-emergency">
           <label>First Name * <input name="firstName" autocomplete="given-name" placeholder="First name" maxlength="60" required></label>
           <label>Last Name * <input name="lastName" autocomplete="family-name" placeholder="Last name" maxlength="60" required></label>
           <label>Phone Number * <input name="phone" type="tel" autocomplete="tel" placeholder="+1 (770) 555-0123" maxlength="32" required></label>
@@ -111,9 +111,9 @@
             </select>
           </label>
           <label class="contact-consent contact-form-wide"><input type="checkbox" name="consent" required> <span>I agree that Razom Healthcare may contact me about my inquiry. *</span></label>
-          <p class="contact-form-note">Please do not include medical details or sensitive personal information. Submitting opens an email draft for you to send.</p>
+          <p class="contact-form-note">Please do not include medical details or sensitive personal information.</p>
           <button class="button" type="submit">Submit Request</button>
-          <p class="contact-form-status" role="status" hidden></p>
+          <p class="contact-form-status contact-form-wide" role="status" hidden></p>
         </form>
       </section>
     </div>

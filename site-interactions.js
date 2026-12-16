@@ -1,4 +1,4 @@
-const phoneFormatMessage = "Enter a phone number with an area code, or include the country code.";
+const phoneFormatMessage = "Enter a valid US phone number with an area code.";
 
 function detailMetadata(title, summary, route, schema) {
   if (!document.querySelector('meta[property="og:image"]')) return;
@@ -36,9 +36,9 @@ function normalizeRazomPhone(value) {
   const raw = value.trim();
   const digits = raw.replace(/\D/g, "");
   if (!/^\+?[\d().\s-]+$/.test(raw)) return "";
-  if (raw.startsWith("+")) return digits.length >= 8 && digits.length <= 15 ? "+" + digits : "";
-  if (!/^(?:1)?\d{10}$/.test(digits)) return "";
-  return (digits.length === 10 ? "+1" : "+") + digits;
+  if (raw.startsWith("+") && !/^1[2-9]\d{2}[2-9]\d{6}$/.test(digits)) return "";
+  if (!/^(?:1)?[2-9]\d{2}[2-9]\d{6}$/.test(digits)) return "";
+  return "+1" + digits.slice(-10);
 }
 
 function showFormErrors(form, messages = {}) {
@@ -73,8 +73,8 @@ function showFormErrors(form, messages = {}) {
       if (field.type === "tel") {
         field.setCustomValidity(field.value.trim() && !normalizeRazomPhone(field.value) ? phoneFormatMessage : "");
       } else if (field.type === "file") {
-        const invalidFile = Array.from(field.files).some(file => !/\.(?:pdf|docx?|jpe?g|png)$/i.test(file.name));
-        field.setCustomValidity(invalidFile ? "Choose a PDF, Word document, JPG or PNG." : "");
+        const invalidFile = Array.from(field.files).some(file => !/\.(?:pdf|docx?)$/i.test(file.name) || file.size > 5 * 1024 ** 2);
+        field.setCustomValidity(invalidFile ? "Choose a PDF or Word document up to 5 MB." : "");
       }
       const { validity } = field;
       if (!force && error.hidden) return;
@@ -112,6 +112,74 @@ function showFormErrors(form, messages = {}) {
   }));
 }
 
+let turnstileScript;
+function loadFormVerification() {
+  turnstileScript ||= new Promise((resolve, reject) => {
+    const script = document.createElement("script");
+    script.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+    script.onload = resolve;
+    script.onerror = reject;
+    document.head.append(script);
+  }).catch(error => { turnstileScript = undefined; throw error; });
+  return turnstileScript;
+}
+
+function attachRazomSubmission(form, kind, status) {
+  const button = form.querySelector('[type="submit"]');
+  const challenge = document.createElement("div");
+  challenge.className = "form-challenge";
+  status.before(challenge);
+  let pending = false;
+  let requestId;
+  form.addEventListener("input", () => { if (!pending) requestId = undefined; });
+  form.addEventListener("submit", async event => {
+    event.preventDefault();
+    if (pending) return;
+    pending = true;
+    button.disabled = true;
+    status.hidden = false;
+    status.textContent = "Sending…";
+    let widget;
+    let timeout;
+    try {
+      const { endpoint, turnstileSiteKey } = await import("/razom-form-settings.js");
+      if (!endpoint || !turnstileSiteKey) throw new Error("Form delivery is not configured");
+      const data = new FormData(form);
+      const source = new URLSearchParams(location.search).get("utm_source") || "";
+      data.set("source", /^[a-z0-9_-]{1,40}$/i.test(source) ? source : "website");
+      data.set("page", location.pathname);
+      data.set("type", kind);
+      data.set("requestId", requestId ||= crypto.randomUUID());
+      await loadFormVerification();
+      data.set("turnstile", await new Promise((resolve, reject) => {
+        const fail = () => reject(new Error("Verification failed"));
+        timeout = setTimeout(fail, 90000);
+        widget = window.turnstile.render(challenge, {
+          sitekey: turnstileSiteKey, action: kind, execution: "execute", appearance: "interaction-only",
+          callback: resolve, "error-callback": fail, "expired-callback": fail, "timeout-callback": fail
+        });
+        window.turnstile.execute(widget);
+      }));
+      const response = await fetch(endpoint, { method: "POST", body: data, signal: AbortSignal.timeout(25000) });
+      if (!response.ok || !(await response.json()).accepted) throw new Error("Delivery failed");
+      status.textContent = kind === "career" ? "Your application was sent. Thank you for applying." :
+        kind === "referral" ? "Your referral was sent. Thank you." : "Your request was received. Razom Healthcare will follow up.";
+      form.reset();
+      requestId = undefined;
+    } catch {
+      const phone = document.createElement("a");
+      phone.href = "tel:+17703294102";
+      phone.textContent = "+1 (770) 329-4102";
+      status.replaceChildren("We couldn’t submit this online. Try again or call Razom Healthcare at ", phone, ".");
+    } finally {
+      clearTimeout(timeout);
+      if (widget !== undefined) window.turnstile.remove(widget);
+      button.disabled = false;
+      pending = false;
+    }
+  });
+}
+
 const callbackDialog = document.createElement("dialog");
 callbackDialog.className = "callback-dialog";
 callbackDialog.setAttribute("aria-labelledby", "callback-title");
@@ -123,20 +191,62 @@ callbackDialog.innerHTML = `
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
     </button>
   </div>
-  <form class="callback-form">
-    <p>Enter the phone number where we can reach you.</p>
+  <form class="callback-form" method="post">
+    <p>Tell us how to reach you. Please leave out any medical information.</p>
     <p class="emergency-notice" id="callback-emergency">This website is not monitored for emergencies. For a medical emergency, <a href="tel:911">call 911</a>.</p>
+    <label for="callback-name">Full name</label>
+    <input id="callback-name" name="fullName" autocomplete="name" maxlength="120" required autofocus>
     <label for="callback-phone">Phone number</label>
-    <input id="callback-phone" type="tel" name="phone" autocomplete="tel" placeholder="+1 (770) 555-0123" maxlength="30" required autofocus>
-    <p class="callback-hint">This opens an email draft. Send it to request your callback.</p>
-    <button class="button" type="submit">Open Email Draft</button>
+    <input id="callback-phone" type="tel" name="phone" autocomplete="tel" placeholder="+1 (770) 555-0123" maxlength="30" required>
+    <label>Email (optional) <input name="email" type="email" autocomplete="email" maxlength="160"></label>
+    <label>Service interest <select name="service" required>
+              <option value="" disabled selected>Select a service</option>
+              <option>Companion Care</option>
+              <option>Live-In Home Care</option>
+              <option>Light Housekeeping</option>
+              <option>Medication Management</option>
+              <option>Senior Care</option>
+              <option>Appointments Escort</option>
+              <option>I’m not sure yet</option>
+            </select></label>
+    <label>ZIP code <input name="zip" autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}(-[0-9]{4})?" maxlength="10" required></label>
+    <label>County <select name="county" required>
+              <option value="" disabled selected>Select your county</option>
+              <option>Bartow County</option>
+              <option>Chattahoochee County</option>
+              <option>Cherokee County</option>
+              <option>Clayton County</option>
+              <option>Cobb County</option>
+              <option>Coweta County</option>
+              <option>DeKalb County</option>
+              <option>Douglas County</option>
+              <option>Fayette County</option>
+              <option>Forsyth County</option>
+              <option>Fulton County</option>
+              <option>Gwinnett County</option>
+              <option>Hall County</option>
+              <option>Harris County</option>
+              <option>Henry County</option>
+              <option>Marion County</option>
+              <option>Muscogee County</option>
+              <option>Newton County</option>
+              <option>Paulding County</option>
+              <option>Pike County</option>
+              <option>Rockdale County</option>
+              <option>Spalding County</option>
+              <option>Troup County</option>
+              <option>Walton County</option>
+              <option>White County</option>
+            </select></label>
+    <label class="form-consent"><input type="checkbox" name="consent" required> <span>I agree that Razom Healthcare may contact me about my request.</span></label>
+    <button class="button" type="submit">Request Callback</button>
     <p class="callback-status" role="status" hidden></p>
   </form>`;
 document.body.append(callbackDialog);
 const callbackForm = callbackDialog.querySelector("form");
 const callbackPhone = callbackForm.elements.phone;
 const callbackStatus = callbackDialog.querySelector(".callback-status");
-showFormErrors(callbackForm, { phone: "Enter the phone number where we can reach you." });
+showFormErrors(callbackForm, { fullName: "Enter your full name.", phone: "Enter your phone number.", zip: "Enter your ZIP code.", county: "Select your county.", service: "Select a service.", consent: "Confirm that Razom Healthcare may contact you." });
 let callbackOpener;
 
 document.addEventListener("click", (event) => {
@@ -154,16 +264,7 @@ callbackDialog.addEventListener("click", (event) => {
   if (event.target === callbackDialog) callbackDialog.close();
 });
 callbackDialog.addEventListener("close", () => callbackOpener?.focus());
-callbackForm.addEventListener("submit", (event) => {
-  event.preventDefault();
-  const number = normalizeRazomPhone(callbackPhone.value);
-  if (!number) return;
-  const subject = encodeURIComponent("Callback request");
-  const message = encodeURIComponent("Please call me back at " + number + ".");
-  callbackStatus.textContent = "Send the draft from your email app to complete the request.";
-  callbackStatus.hidden = false;
-  window.location.href = "mailto:info@razomhealthcare.com?subject=" + subject + "&body=" + message;
-});
+attachRazomSubmission(callbackForm, "callback", callbackStatus);
 
 const backgroundMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const mobileVideo = matchMedia("(max-width: 767px)");

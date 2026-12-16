@@ -206,7 +206,7 @@
 
 .hero .hero-after-hours { margin-top: 14px; font-size: 1rem; }
 .hero-after-hours a, .care-process-steps p a { text-decoration: underline; text-underline-offset: .2em; }
-.hero-after-hours a:hover { color: white; }
+@media (max-width: 767px) { .hero .hero-after-hours { text-align: center; } }
 .care-process-steps p a { color: var(--violet); }
 
 .care-benefits { padding-block: 80px; color: #111; }
