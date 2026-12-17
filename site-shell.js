@@ -103,7 +103,17 @@ document.querySelector('.site-header [data-page="' + navigationPage + '"]')
 const accessibilityWidget = document.createElement("script");
 accessibilityWidget.src = "https://cdn.userway.org/widget.js";
 accessibilityWidget.dataset.account = "m1Y1yHo0MY";
+accessibilityWidget.dataset.mobile = "true";
+accessibilityWidget.dataset.position = "5";
 accessibilityWidget.async = true;
+accessibilityWidget.addEventListener("error", () => {
+  const help = document.createElement("a");
+  help.className = "accessibility-help";
+  help.href = "/accessibility.html";
+  help.setAttribute("aria-label", "Accessibility help");
+  help.innerHTML = '<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="2" fill="currentColor" stroke="none"/><path d="M4 8l8 2 8-2m-8 2v5m0 0l-4 6m4-6 4 6"/></svg>';
+  document.body.append(help);
+}, { once: true });
 document.head.append(accessibilityWidget);
 
 function loadRazomChat() {

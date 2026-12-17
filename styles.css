@@ -140,6 +140,27 @@ main:has(> [data-career-detail][hidden]):has(> [data-career-unavailable][hidden]
 .button:focus-visible { outline-color: var(--violet); }
 .hero .button:focus-visible { outline-color: white; }
 
+.accessibility-help {
+  position: fixed;
+  left: max(16px, env(safe-area-inset-left));
+  bottom: calc(16px + env(safe-area-inset-bottom));
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 2px solid white;
+  border-radius: 50%;
+  background: var(--violet);
+  color: white;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 25%);
+}
+.accessibility-help:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px var(--violet);
+}
+
 .hero {
   position: relative;
   isolation: isolate;
