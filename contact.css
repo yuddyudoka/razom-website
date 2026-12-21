@@ -1,5 +1,7 @@
 .contact-banner { --page-banner-position: center 36%; }
 
+.referral-banner img { display: block; width: 100%; height: auto; object-fit: contain; object-position: center top; }
+
 .contact-columns {
   display: grid;
   grid-template-columns: minmax(0, 488fr) minmax(0, 752fr);
